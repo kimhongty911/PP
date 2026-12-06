@@ -101,6 +101,7 @@ def evaluate(args, out_dir, model, preprocess, device):
     gallery.to_csv(out_dir / "gallery_meta.csv", index=False)
     pd.DataFrame({"query": queries["path"], "true_cls": queries["cls"],
                   "pred_top1": [t[0] for t in top_cls],
+                  "top1_path": [gallery.loc[row[0], "path"] for row in ids],
                   "top_classes": ["|".join(t) for t in top_cls],
                   "top1_score": scores[:, 0].round(4), "hit@1": hit1, f"hit@{k}": hitk}
                  ).to_csv(out_dir / "results.csv", index=False)

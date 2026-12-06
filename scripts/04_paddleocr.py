@@ -11,9 +11,11 @@ Run:  python scripts/04_paddleocr.py --images-dir data/processed/crops --limit 5
 """
 import argparse
 import json
+import os
 import sys
 from pathlib import Path
 
+os.environ.setdefault("PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK", "True")
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import pandas as pd
@@ -24,12 +26,17 @@ from src.utils import list_images, part_candidates, sample_images
 
 
 def build_ocr(lang):
+    """enable_mkldnn=False avoids a crash seen on Windows CPU
+    ("ConvertPirAttribute2RuntimeAttribute not support ...")."""
     from paddleocr import PaddleOCR
-    try:   # PaddleOCR 3.x
-        return PaddleOCR(lang=lang, use_doc_orientation_classify=False,
-                         use_doc_unwarping=False, use_textline_orientation=False)
-    except (TypeError, ValueError):   # older 2.x
-        return PaddleOCR(lang=lang, use_angle_cls=True)
+    base = dict(lang=lang, use_doc_orientation_classify=False,
+                use_doc_unwarping=False, use_textline_orientation=False)
+    for extra in ({"enable_mkldnn": False}, {}):          # PaddleOCR 3.x
+        try:
+            return PaddleOCR(**base, **extra)
+        except (TypeError, ValueError):
+            continue
+    return PaddleOCR(lang=lang, use_angle_cls=True)        # older 2.x
 
 
 def read_text(ocr, path):
@@ -64,11 +71,13 @@ def main():
     ocr = build_ocr(args.lang)
 
     rows = []
+    n_failed, first_error = 0, None
     for p in tqdm(images, desc="PaddleOCR"):
         try:
             items = read_text(ocr, p)
         except Exception as e:                             # noqa: BLE001
-            print(f"  failed on {p.name}: {e}")
+            n_failed += 1
+            first_error = first_error or str(e).strip().splitlines()[0]
             items = []
         kept = [(t, s) for t, s in items if s >= args.min_conf]
         texts = [t for t, _ in kept]
@@ -80,11 +89,22 @@ def main():
                      "raw": json.dumps([{"text": t, "conf": round(s, 3)} for t, s in items],
                                        ensure_ascii=False)})
 
+    if n_failed == len(images):
+        sys.exit("\nOCR CRASHED on every image, so there is NO result to report.\n"
+                 f"Error: {first_error}\n"
+                 "Do not write '0% text found'. Send this error to your helper, "
+                 "or run this step on Google Colab.")
+    if n_failed:
+        print(f"\nWARNING: OCR crashed on {n_failed} of {len(images)} images "
+              f"({first_error}). Those are NOT counted as 'no text'.")
+
     df = pd.DataFrame(rows)
     out_dir = OUTPUTS / "ocr"
     out_dir.mkdir(parents=True, exist_ok=True)
     df.to_csv(out_dir / "ocr_results.csv", index=False)
 
+    ok = len(df) - n_failed
+    print(f"\nImages OCR actually ran on   : {ok} of {len(df)}")
     with_text = (df["n_lines_kept"] > 0).mean()
     with_pn = (df["part_candidates"] != "").mean()
     print(f"\nImages with any trusted text : {100 * with_text:.1f}%")

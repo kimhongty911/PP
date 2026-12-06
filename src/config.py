@@ -16,7 +16,7 @@ IMAGE_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
 
 # Models (match these to the existing project's code if it uses different variants)
 YOLO_BASE = "yolov8n-seg.pt"              # starting weights for fine-tuning
-CLIP_MODEL = "ViT-B-32"
+CLIP_MODEL = "ViT-B-32-quickgelu"
 CLIP_PRETRAINED = "openai"
 TEXT_MODEL = "BAAI/bge-m3"
 OCR_LANG = "en"
