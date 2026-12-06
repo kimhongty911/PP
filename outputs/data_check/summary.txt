@@ -1,0 +1,12 @@
+Folder checked        : E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts
+Total images          : 9239
+Classes               : 50
+Images per split      : {'train': 8739, 'test': 250, 'val': 250}
+Image size (w x h)    : min 224x224, max 224x224
+Broken images         : 0
+Tiny images (<64px)  : 0
+Duplicate images      : 0
+  of which LEAKAGE    : 0   (same image in different splits)
+  same image, 2 labels: 0
+Smallest class (train): 110
+Largest class (train) : 200

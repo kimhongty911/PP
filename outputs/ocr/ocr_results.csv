@@ -1,0 +1,51 @@
+image,n_lines_found,n_lines_kept,text_all,part_candidates,raw
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\test\BRAKE CALIPER\4.jpg,4,4,BRACKET FLOATING CALIPER BOOTE,,"[{""text"": ""BRACKET"", ""conf"": 0.999}, {""text"": ""FLOATING"", ""conf"": 1.0}, {""text"": ""CALIPER"", ""conf"": 0.999}, {""text"": ""BOOTE"", ""conf"": 0.693}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\test\VACUUM BRAKE BOOSTER\1.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\BATTERY\039.jpg,6,5,VARTA B18 44Ah·12V 440 BLUE,,"[{""text"": ""VARTA"", ""conf"": 1.0}, {""text"": ""B18"", ""conf"": 0.92}, {""text"": ""44Ah·12V"", ""conf"": 0.966}, {""text"": ""440"", ""conf"": 1.0}, {""text"": ""BLUE"", ""conf"": 0.984}, {""text"": ""0"", ""conf"": 0.325}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\BRAKE PAD\045.jpg,1,0,,,"[{""text"": ""J"", ""conf"": 0.183}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\BRAKE PAD\056.jpg,1,1,W,,"[{""text"": ""W"", ""conf"": 0.748}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\BRAKE ROTOR\045.jpg,1,0,,,"[{""text"": ""S"", ""conf"": 0.463}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CARBERATOR\033.jpg,1,0,,,"[{""text"": """", ""conf"": 0.0}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CARBERATOR\058.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CARBERATOR\123.jpg,1,0,,,"[{""text"": ""R"", ""conf"": 0.519}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CARBERATOR\154.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CYLINDER HEAD\078.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CYLINDER HEAD\086.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\CYLINDER HEAD\131.jpg,1,0,,,"[{""text"": ""COPOOTO"", ""conf"": 0.359}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\DISTRIBUTOR\020.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\FUSE BOX\053.jpg,3,1,0.100,0.100,"[{""text"": ""ONO"", ""conf"": 0.594}, {""text"": ""OnO"", ""conf"": 0.499}, {""text"": ""0.100"", ""conf"": 0.858}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\GAS CAP\107.jpg,4,4,TEN TO CLICK A LOOSE CAP MAY TURN ON SERVICE OR CHECK ENGINE LIGHT,,"[{""text"": ""TEN TO CLICK"", ""conf"": 1.0}, {""text"": ""A LOOSE CAP MAY TURN"", ""conf"": 0.99}, {""text"": ""ON SERVICE OR CHECK"", ""conf"": 0.978}, {""text"": ""ENGINE LIGHT"", ""conf"": 1.0}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\HEADLIGHTS\149.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\IDLER ARM\044.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\IGNITION COIL\123.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\INSTRUMENT CLUSTER\010.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\INSTRUMENT CLUSTER\118.jpg,17,13,5 1000 2 6 0 RN 8 D D3 189 2 2862 1,,"[{""text"": ""5"", ""conf"": 0.987}, {""text"": ""1000"", ""conf"": 0.956}, {""text"": ""2"", ""conf"": 1.0}, {""text"": ""6"", ""conf"": 0.949}, {""text"": ""0"", ""conf"": 0.996}, {""text"": ""RN"", ""conf"": 0.991}, {""text"": ""C"", ""conf"": 0.257}, {""text"": ""合"", ""conf"": 0.294}, {""text"": ""8"", ""conf"": 0.998}, {""text"": ""D"", ""conf"": 0.979}, {""text"": ""D3"", ""conf"": 0.982}, {""text"": ""189"", ""conf"": 0.658}, {""text"": ""2"", ""conf"": 1.0}, {""text"": ""177"", ""conf"": 0.498}, {""text"": ""7"", ""conf"": 0.581}, {""text"": ""2862"", ""conf"": 1.0}, {""text"": ""1"", ""conf"": 0.705}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\LEAF SPRING\076.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\LEAF SPRING\101.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OIL FILTER\022.jpg,1,1,2,,"[{""text"": ""2"", ""conf"": 0.756}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OIL PRESSURE SENSOR\018.jpg,9,9,VPSA-0-10 PN880-00010 G-Sensor signal Connecting: Shell-Ground WK-Alarm(0.5bar) Thread M10*1 PD:072518 DD,0.5BAR|072518|PN880-00010|VPSA-0-10,"[{""text"": ""VPSA-0-10"", ""conf"": 0.967}, {""text"": ""PN880-00010"", ""conf"": 0.942}, {""text"": ""G-Sensor signal"", ""conf"": 0.965}, {""text"": ""Connecting:"", ""conf"": 0.902}, {""text"": ""Shell-Ground"", ""conf"": 0.958}, {""text"": ""WK-Alarm(0.5bar)"", ""conf"": 0.961}, {""text"": ""Thread M10*1"", ""conf"": 0.925}, {""text"": ""PD:072518"", ""conf"": 1.0}, {""text"": ""DD"", ""conf"": 0.919}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OIL PRESSURE SENSOR\130.jpg,1,1,C,,"[{""text"": ""C"", ""conf"": 0.665}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OVERFLOW TANK\042.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OXYGEN SENSOR\001.jpg,1,0,,,"[{""text"": """", ""conf"": 0.0}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OXYGEN SENSOR\082.jpg,1,0,,,"[{""text"": ""C"", ""conf"": 0.393}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\OXYGEN SENSOR\131.jpg,1,0,,,"[{""text"": ""园"", ""conf"": 0.144}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\PRESSURE PLATE\174.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\RADIATOR\062.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\RADIO\003.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\RIM\037.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\RIM\137.jpg,1,0,,,"[{""text"": ""G"", ""conf"": 0.227}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\SIDE MIRROR\025.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\SPARK PLUG\062.jpg,1,1,GA,,"[{""text"": ""GA"", ""conf"": 0.87}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\SPOILER\047.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\TAILLIGHTS\149.jpg,1,0,,,"[{""text"": ""H"", ""conf"": 0.564}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\THERMOSTAT\061.jpg,1,0,,,"[{""text"": ""COO"", ""conf"": 0.208}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\THERMOSTAT\068.jpg,2,2,Bypass Valve,,"[{""text"": ""Bypass"", ""conf"": 1.0}, {""text"": ""Valve"", ""conf"": 1.0}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\TORQUE CONVERTER\032.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\TORQUE CONVERTER\157.jpg,1,1,9,,"[{""text"": ""9"", ""conf"": 0.718}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\TRANSMISSION\152.jpg,1,0,,,"[{""text"": ""O"", ""conf"": 0.454}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\VACUUM BRAKE BOOSTER\096.jpg,1,1,J,,"[{""text"": ""J"", ""conf"": 0.678}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\VALVE LIFTER\083.jpg,0,0,,,[]
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\train\WATER PUMP\092.jpg,1,0,,,"[{""text"": ""40"", ""conf"": 0.439}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\AIR COMPRESSOR\1.jpg,1,0,,,"[{""text"": ""恒"", ""conf"": 0.363}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\DISTRIBUTOR\4.jpg,1,0,,,"[{""text"": """", ""conf"": 0.0}]"
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RIM\3.jpg,0,0,,,[]

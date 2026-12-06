@@ -1,0 +1,31 @@
+query_id,query,rank,part_number,name,semantic_score,exact_match
+4.jpg,BRACKET FLOATING CALIPER BOOTE,1,EX-BP-10001,Front Brake Pad Set,0.469,False
+4.jpg,BRACKET FLOATING CALIPER BOOTE,2,EX-OF-20002,Oil Filter,0.4678,False
+4.jpg,BRACKET FLOATING CALIPER BOOTE,3,EX-WB-60006,Wheel Bearing,0.4646,False
+039.jpg,VARTA B18 44Ah·12V 440 BLUE,1,EX-SP-30003,Spark Plug,0.4431,False
+039.jpg,VARTA B18 44Ah·12V 440 BLUE,2,EX-OF-20002,Oil Filter,0.4127,False
+039.jpg,VARTA B18 44Ah·12V 440 BLUE,3,EX-AF-40004,Air Filter,0.4027,False
+056.jpg,W,1,EX-WB-60006,Wheel Bearing,0.3345,False
+056.jpg,W,2,EX-OF-20002,Oil Filter,0.2963,False
+056.jpg,W,3,EX-AF-40004,Air Filter,0.278,False
+053.jpg,0.100,1,EX-AF-40004,Air Filter,0.4052,False
+053.jpg,0.100,2,EX-IC-50005,Ignition Coil,0.3977,False
+053.jpg,0.100,3,EX-BP-10001,Front Brake Pad Set,0.3872,False
+107.jpg,TEN TO CLICK A LOOSE CAP MAY TURN ON SERVICE OR CHECK ENGINE LIGHT,1,EX-IC-50005,Ignition Coil,0.4288,False
+107.jpg,TEN TO CLICK A LOOSE CAP MAY TURN ON SERVICE OR CHECK ENGINE LIGHT,2,EX-OF-20002,Oil Filter,0.4243,False
+107.jpg,TEN TO CLICK A LOOSE CAP MAY TURN ON SERVICE OR CHECK ENGINE LIGHT,3,EX-AF-40004,Air Filter,0.4035,False
+118.jpg,5 1000 2 6 0 RN 8 D D3 189 2 2862 1,1,EX-WB-60006,Wheel Bearing,0.4322,False
+118.jpg,5 1000 2 6 0 RN 8 D D3 189 2 2862 1,2,EX-IC-50005,Ignition Coil,0.4256,False
+118.jpg,5 1000 2 6 0 RN 8 D D3 189 2 2862 1,3,EX-OF-20002,Oil Filter,0.4182,False
+022.jpg,2,1,EX-OF-20002,Oil Filter,0.3829,False
+022.jpg,2,2,EX-AF-40004,Air Filter,0.3307,False
+022.jpg,2,3,EX-SP-30003,Spark Plug,0.3197,False
+018.jpg,VPSA-0-10 PN880-00010 G-Sensor signal Connecting: Shell-Ground WK-Alarm(0.5bar) Thread M10*1 PD:072518 DD,1,EX-OF-20002,Oil Filter,0.4621,False
+018.jpg,VPSA-0-10 PN880-00010 G-Sensor signal Connecting: Shell-Ground WK-Alarm(0.5bar) Thread M10*1 PD:072518 DD,2,EX-SP-30003,Spark Plug,0.4427,False
+018.jpg,VPSA-0-10 PN880-00010 G-Sensor signal Connecting: Shell-Ground WK-Alarm(0.5bar) Thread M10*1 PD:072518 DD,3,EX-AF-40004,Air Filter,0.4262,False
+130.jpg,C,1,EX-IC-50005,Ignition Coil,0.3375,False
+130.jpg,C,2,EX-BP-10001,Front Brake Pad Set,0.3285,False
+130.jpg,C,3,EX-AF-40004,Air Filter,0.3187,False
+062.jpg,GA,1,EX-AF-40004,Air Filter,0.2959,False
+062.jpg,GA,2,EX-OF-20002,Oil Filter,0.282,False
+062.jpg,GA,3,EX-IC-50005,Ignition Coil,0.2683,False
