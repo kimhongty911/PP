@@ -5,3 +5,4 @@ outputs/*
 __pycache__/
 *.pt
 *.index
+datasets/
