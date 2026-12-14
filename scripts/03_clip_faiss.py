@@ -1,4 +1,4 @@
-"""STEP 2 - CLIP + FAISS: image embeddings and visual similarity search.
+"""STEP 3 - CLIP + FAISS: image embeddings and visual similarity search.
 
 Mode A (default): build a FAISS index from the TRAIN images (the "gallery"),
     search with the TEST images (the "queries"), and report Recall@1 / Recall@5.
@@ -81,6 +81,23 @@ def evaluate(args, out_dir, model, preprocess, device):
     g_emb = embed_images(gallery["path"].tolist(), model, preprocess, device, args.batch_size)
     q_emb = embed_images(queries["path"].tolist(), model, preprocess, device, args.batch_size)
 
+    # ------------------------------------------------------------------
+    # NEW: save embeddings + labels so the No Match test (and others)
+    # never has to recompute CLIP. Row i of each .npy file matches row i
+    # of gallery_meta.csv / queries_meta.csv.
+    # ------------------------------------------------------------------
+    emb_dir = out_dir / "embeddings"
+    emb_dir.mkdir(parents=True, exist_ok=True)
+    np.save(emb_dir / "train_emb.npy", g_emb)
+    np.save(emb_dir / "test_emb.npy", q_emb)
+    np.save(emb_dir / "train_labels.npy", gallery["cls"].to_numpy(dtype=str))
+    np.save(emb_dir / "test_labels.npy", queries["cls"].to_numpy(dtype=str))
+    queries.to_csv(emb_dir / "queries_meta.csv", index=False)   # test image order + paths
+    print(f"Saved embeddings to {emb_dir}")
+    print("  train_emb", g_emb.shape, "| test_emb", q_emb.shape,
+          "| norm check", float(np.linalg.norm(g_emb[0])))
+    # ------------------------------------------------------------------
+
     index = faiss.IndexFlatIP(g_emb.shape[1])             # exact search, fine for small data
     index.add(g_emb)
     k = min(args.topk, len(gallery))
@@ -112,7 +129,7 @@ def evaluate(args, out_dir, model, preprocess, device):
              [(gallery.loc[j, "path"], gallery.loc[j, "cls"], float(s))
               for j, s in zip(ids[i], scores[i])]) for i in pick]
     make_montage(rows, out_dir / "examples.png")
-    print("\nSaved to", out_dir, "(results.csv, examples.png, gallery.index)")
+    print("\nSaved to", out_dir, "(results.csv, examples.png, gallery.index, embeddings/)")
 
 
 def search_one(args, out_dir, model, preprocess, device):

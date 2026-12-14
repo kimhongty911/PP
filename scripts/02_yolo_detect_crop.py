@@ -1,4 +1,4 @@
-"""STEP 1b - YOLOv8: detect the part and crop it.
+"""STEP 2 - YOLOv8: detect the part and crop it.
 
 Saves one crop per image (same folder layout as the input) so the next steps
 (CLIP, OCR) can run on the crops. If nothing is detected, the FULL image is

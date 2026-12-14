@@ -1,0 +1,4 @@
+no_match_threshold: 0.92
+no_match_status: final
+adapter_threshold: 0.83
+adapter_status: tuned on clean valid, 10 folds, target FAR <= 10% (scripts/12_compare.py)

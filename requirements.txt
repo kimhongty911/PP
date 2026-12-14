@@ -1,11 +1,25 @@
 # Use a fresh virtual environment (Python 3.10 - 3.12 recommended)
-ultralytics            # YOLOv8
-open_clip_torch        # CLIP
-faiss-cpu              # FAISS (CPU build is enough for this project)
+ultralytics            # YOLOv8 (train + detect/crop)
+open_clip_torch        # CLIP image embeddings (installs torch; torch also trains the adapter)
+faiss-cpu              # FAISS similarity search (CPU build is enough for this project)
 paddlepaddle           # backend for PaddleOCR (CPU build)
-paddleocr              # PaddleOCR
-sentence-transformers  # loads BGE-M3
+paddleocr              # PaddleOCR text reading
+sentence-transformers  # loads BGE-M3 text embeddings
 pandas
 numpy
 pillow
 tqdm
+matplotlib             # charts (scripts/08_no_match.py, scripts/13_robustness.py)
+pyyaml                 # reads/writes config.yaml (scripts 08, 12, 14, src/no_match.py)
+
+# Optional, for running the tests in tests/
+# pytest
+
+# Tested-with versions (this project's working environment, Python 3.13 on Windows).
+# The list above is intentionally unpinned so it still installs on Colab / other
+# Python versions; pin to these if you need an exact, reproducible environment:
+#   ultralytics==8.4.226        faiss-cpu==1.16.0        paddlepaddle==3.3.1
+#   open_clip_torch==4.2.2      paddleocr==3.8.0         sentence-transformers==6.3.0
+#   torch==2.15.0               pandas==3.1.2            numpy==2.3.5
+#   pillow==13.0.0              tqdm==4.70.1             matplotlib==3.11.2
+#   PyYAML==6.0.2

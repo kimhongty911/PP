@@ -1,4 +1,4 @@
-"""STEP 1a - YOLOv8: fine-tune on the Carparts Segmentation dataset.
+"""STEP 1 - YOLOv8: fine-tune on the Carparts Segmentation dataset.
 
 The default YOLOv8 weights know COCO objects (cars, people...), NOT car parts,
 so we fine-tune first. Use a GPU if you can (Google Colab is fine); on CPU use

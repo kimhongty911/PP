@@ -1,5 +1,10 @@
 """
-Part 1: count and check the Kaggle 50 Types of Car Parts dataset.
+Part 1 (Member 1): count and check the Kaggle 50 Types of Car Parts dataset.
+
+This is Member 1's standalone dataset validator. It overlaps with scripts 00 and
+06 on purpose: 00 checks the folder is present, 06 does the full broken/duplicate/
+leakage audit, and this script is the lightweight count-and-compare-to-the-report
+check that produces outputs/member1/labels.csv for the rest of the team.
 
 Run from the project root (car-part-retrieval) with .venv active:
     python scripts/count_data.py
@@ -9,15 +14,23 @@ Splits expected: train, valid, test
 Output: outputs/member1/labels.csv  (relative paths, one label per image)
 """
 
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 import pandas as pd
 from PIL import Image
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data" / "raw" / "kaggle_50_car_parts"
-OUT = ROOT / "outputs" / "member1"
-EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".webp"}
+from src.config import IMAGE_EXTS, KAGGLE_50, OUTPUTS  # single source of truth for paths/exts
+
+DATA = KAGGLE_50
+OUT = OUTPUTS / "member1"
+EXTS = IMAGE_EXTS
+
+# From the Progress 3 report. A mismatch prints a warning, it does not stop the run.
+EXPECTED = {"train": 8739, "valid": 250, "test": 250}
+EXPECTED_CLASSES = 50
 
 # From the Progress 3 report. A mismatch prints a warning, it does not stop the run.
 EXPECTED = {"train": 8739, "valid": 250, "test": 250}

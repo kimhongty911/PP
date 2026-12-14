@@ -1,4 +1,4 @@
-"""STEP 4 - BGE-M3 + FAISS: text embeddings and text search over a catalogue.
+"""STEP 5 - BGE-M3 + FAISS: text embeddings and text search over a catalogue.
 
 Catalogue CSV columns: part_number, brand, name, description  (extra columns OK).
 Start with data/catalogue/catalogue_template.csv, then replace it with real data.

@@ -1,8 +1,21 @@
+# Datasets and generated files: re-create them with the scripts (see README run order)
 data/raw/*
 data/processed/*
 outputs/*
 !**/.gitkeep
-__pycache__/
+datasets/
+
+# Model weights and FAISS indexes (large; share them by Drive / Hugging Face instead)
 *.pt
 *.index
-datasets/
+
+# Your own test photos: only the README is shared
+demo_images/*
+!demo_images/README.txt
+
+# Python and editor files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.vscode/
