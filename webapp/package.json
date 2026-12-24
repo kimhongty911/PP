@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node frontend/server.js",
     "check": "node frontend/check.js",
-    "test": "node --test frontend/test/",
+    "test": "node --test \"frontend/test/*.test.js\"",
     "staff": "node frontend/staff.js"
   },
   "dependencies": {
