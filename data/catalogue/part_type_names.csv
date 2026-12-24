@@ -1,0 +1,281 @@
+name,language,category
+ac compressor,en,AIR COMPRESSOR
+a/c compressor,en,AIR COMPRESSOR
+air conditioning compressor,en,AIR COMPRESSOR
+air conditioner compressor,en,AIR COMPRESSOR
+air con compressor,en,AIR COMPRESSOR
+air compressor,en,AIR COMPRESSOR
+alternator,en,ALTERNATOR
+battery,en,BATTERY
+car battery,en,BATTERY
+auto battery,en,BATTERY
+automotive battery,en,BATTERY
+vehicle battery,en,BATTERY
+brake caliper,en,BRAKE CALIPER
+caliper,en,BRAKE CALIPER
+disc brake caliper,en,BRAKE CALIPER
+front brake caliper,en,BRAKE CALIPER
+rear brake caliper,en,BRAKE CALIPER
+brake pads,en,BRAKE PAD
+disc brake pads,en,BRAKE PAD
+front brake pads,en,BRAKE PAD
+rear brake pads,en,BRAKE PAD
+ceramic brake pads,en,BRAKE PAD
+front and rear brake pads,en,BRAKE PAD
+brake rotor,en,BRAKE ROTOR
+rotors,en,BRAKE ROTOR
+brake disc,en,BRAKE ROTOR
+brake disk,en,BRAKE ROTOR
+disc brake rotor,en,BRAKE ROTOR
+front brake rotors,en,BRAKE ROTOR
+rear brake rotors,en,BRAKE ROTOR
+front rotors,en,BRAKE ROTOR
+rear rotors,en,BRAKE ROTOR
+camshaft,en,CAMSHAFT
+cam shaft,en,CAMSHAFT
+carburetor,en,CARBERATOR
+carburettor,en,CARBERATOR
+carberator,en,CARBERATOR
+carb,en,CARBERATOR
+clutch plate,en,CLUTCH PLATE
+clutch disc,en,CLUTCH PLATE
+clutch disk,en,CLUTCH PLATE
+clutch friction disc,en,CLUTCH PLATE
+coil spring,en,COIL SPRING
+suspension coil spring,en,COIL SPRING
+front coil springs,en,COIL SPRING
+rear coil springs,en,COIL SPRING
+crankshaft,en,CRANKSHAFT
+crank shaft,en,CRANKSHAFT
+cylinder head,en,CYLINDER HEAD
+engine cylinder head,en,CYLINDER HEAD
+distributor,en,DISTRIBUTOR
+ignition distributor,en,DISTRIBUTOR
+engine block,en,ENGINE BLOCK
+cylinder block,en,ENGINE BLOCK
+short block,en,ENGINE BLOCK
+engine valve,en,ENGINE VALVE
+intake valve,en,ENGINE VALVE
+exhaust valve,en,ENGINE VALVE
+engine intake valve,en,ENGINE VALVE
+engine exhaust valve,en,ENGINE VALVE
+fuel injector,en,FUEL INJECTOR
+injector,en,FUEL INJECTOR
+fuse box,en,FUSE BOX
+fuse block,en,FUSE BOX
+fuse panel,en,FUSE BOX
+gas cap,en,GAS CAP
+fuel cap,en,GAS CAP
+gas tank cap,en,GAS CAP
+fuel tank cap,en,GAS CAP
+petrol cap,en,GAS CAP
+headlight,en,HEADLIGHTS
+head light,en,HEADLIGHTS
+headlamp,en,HEADLIGHTS
+head lamp,en,HEADLIGHTS
+headlight assembly,en,HEADLIGHTS
+headlamp assembly,en,HEADLIGHTS
+head light assembly,en,HEADLIGHTS
+idler arm,en,IDLER ARM
+steering idler arm,en,IDLER ARM
+ignition coil,en,IGNITION COIL
+coil pack,en,IGNITION COIL
+ignition coil pack,en,IGNITION COIL
+instrument cluster,en,INSTRUMENT CLUSTER
+gauge cluster,en,INSTRUMENT CLUSTER
+speedometer cluster,en,INSTRUMENT CLUSTER
+dash cluster,en,INSTRUMENT CLUSTER
+instrument panel cluster,en,INSTRUMENT CLUSTER
+leaf spring,en,LEAF SPRING
+rear leaf springs,en,LEAF SPRING
+lower control arm,en,LOWER CONTROL ARM
+control arm,en,LOWER CONTROL ARM
+front lower control arm,en,LOWER CONTROL ARM
+muffler,en,MUFFLER
+exhaust muffler,en,MUFFLER
+silencer,en,MUFFLER
+exhaust silencer,en,MUFFLER
+oil filter,en,OIL FILTER
+engine oil filter,en,OIL FILTER
+oil pan,en,OIL PAN
+engine oil pan,en,OIL PAN
+oil sump,en,OIL PAN
+oil pressure sensor,en,OIL PRESSURE SENSOR
+oil pressure switch,en,OIL PRESSURE SENSOR
+oil pressure sender,en,OIL PRESSURE SENSOR
+oil pressure sending unit,en,OIL PRESSURE SENSOR
+overflow tank,en,OVERFLOW TANK
+coolant overflow tank,en,OVERFLOW TANK
+coolant reservoir,en,OVERFLOW TANK
+coolant reservoir tank,en,OVERFLOW TANK
+expansion tank,en,OVERFLOW TANK
+coolant expansion tank,en,OVERFLOW TANK
+radiator overflow tank,en,OVERFLOW TANK
+coolant recovery tank,en,OVERFLOW TANK
+oxygen sensor,en,OXYGEN SENSOR
+o2 sensor,en,OXYGEN SENSOR
+lambda sensor,en,OXYGEN SENSOR
+piston,en,PISTON
+engine piston,en,PISTON
+pressure plate,en,PRESSURE PLATE
+clutch pressure plate,en,PRESSURE PLATE
+clutch cover,en,PRESSURE PLATE
+radiator,en,RADIATOR
+engine radiator,en,RADIATOR
+radiator fan,en,RADIATOR FAN
+radiator cooling fan,en,RADIATOR FAN
+engine cooling fan,en,RADIATOR FAN
+radiator fan assembly,en,RADIATOR FAN
+cooling fan assembly,en,RADIATOR FAN
+radiator hose,en,RADIATOR HOSE
+upper radiator hose,en,RADIATOR HOSE
+lower radiator hose,en,RADIATOR HOSE
+coolant hose,en,RADIATOR HOSE
+car radio,en,RADIO
+car stereo,en,RADIO
+auto radio,en,RADIO
+car audio receiver,en,RADIO
+rim,en,RIM
+wheel rim,en,RIM
+alloy wheel,en,RIM
+alloy rim,en,RIM
+shift knob,en,SHIFT KNOB
+gear knob,en,SHIFT KNOB
+gear shift knob,en,SHIFT KNOB
+shifter knob,en,SHIFT KNOB
+shift lever knob,en,SHIFT KNOB
+side mirror,en,SIDE MIRROR
+door mirror,en,SIDE MIRROR
+wing mirror,en,SIDE MIRROR
+side view mirror,en,SIDE MIRROR
+spark plug,en,SPARK PLUG
+sparkplug,en,SPARK PLUG
+iridium spark plugs,en,SPARK PLUG
+platinum spark plugs,en,SPARK PLUG
+spoiler,en,SPOILER
+rear spoiler,en,SPOILER
+trunk spoiler,en,SPOILER
+rear wing spoiler,en,SPOILER
+starter,en,STARTER
+starter motor,en,STARTER
+engine starter,en,STARTER
+tail light,en,TAILLIGHTS
+taillight,en,TAILLIGHTS
+tail lamp,en,TAILLIGHTS
+tail light assembly,en,TAILLIGHTS
+taillight assembly,en,TAILLIGHTS
+tail lamp assembly,en,TAILLIGHTS
+rear light,en,TAILLIGHTS
+thermostat,en,THERMOSTAT
+engine thermostat,en,THERMOSTAT
+coolant thermostat,en,THERMOSTAT
+engine coolant thermostat,en,THERMOSTAT
+torque converter,en,TORQUE CONVERTER
+transmission,en,TRANSMISSION
+gearbox,en,TRANSMISSION
+automatic transmission,en,TRANSMISSION
+manual transmission,en,TRANSMISSION
+brake booster,en,VACUUM BRAKE BOOSTER
+vacuum brake booster,en,VACUUM BRAKE BOOSTER
+power brake booster,en,VACUUM BRAKE BOOSTER
+valve lifter,en,VALVE LIFTER
+hydraulic lifter,en,VALVE LIFTER
+hydraulic valve lifter,en,VALVE LIFTER
+lifters,en,VALVE LIFTER
+valve tappet,en,VALVE LIFTER
+water pump,en,WATER PUMP
+engine water pump,en,WATER PUMP
+coolant pump,en,WATER PUMP
+window regulator,en,WINDOW REGULATOR
+power window regulator,en,WINDOW REGULATOR
+window lift regulator,en,WINDOW REGULATOR
+compresseur de climatisation,fr,AIR COMPRESSOR
+compresseur clim,fr,AIR COMPRESSOR
+compresseur d'air,fr,AIR COMPRESSOR
+alternateur,fr,ALTERNATOR
+batterie,fr,BATTERY
+batterie de voiture,fr,BATTERY
+batterie auto,fr,BATTERY
+étrier de frein,fr,BRAKE CALIPER
+étrier,fr,BRAKE CALIPER
+plaquettes de frein,fr,BRAKE PAD
+plaquettes de frein avant,fr,BRAKE PAD
+plaquettes de frein arrière,fr,BRAKE PAD
+disque de frein,fr,BRAKE ROTOR
+disques de frein avant,fr,BRAKE ROTOR
+disques de frein arrière,fr,BRAKE ROTOR
+arbre à cames,fr,CAMSHAFT
+carburateur,fr,CARBERATOR
+disque d'embrayage,fr,CLUTCH PLATE
+ressort hélicoïdal,fr,COIL SPRING
+ressort de suspension,fr,COIL SPRING
+vilebrequin,fr,CRANKSHAFT
+culasse,fr,CYLINDER HEAD
+allumeur,fr,DISTRIBUTOR
+distributeur d'allumage,fr,DISTRIBUTOR
+bloc moteur,fr,ENGINE BLOCK
+soupape,fr,ENGINE VALVE
+soupape moteur,fr,ENGINE VALVE
+soupape d'admission,fr,ENGINE VALVE
+soupape d'échappement,fr,ENGINE VALVE
+injecteur,fr,FUEL INJECTOR
+injecteur de carburant,fr,FUEL INJECTOR
+boîte à fusibles,fr,FUSE BOX
+bouchon de réservoir,fr,GAS CAP
+bouchon d'essence,fr,GAS CAP
+phare,fr,HEADLIGHTS
+phare avant,fr,HEADLIGHTS
+bras de renvoi,fr,IDLER ARM
+bras de renvoi de direction,fr,IDLER ARM
+bobine d'allumage,fr,IGNITION COIL
+combiné d'instruments,fr,INSTRUMENT CLUSTER
+bloc compteur,fr,INSTRUMENT CLUSTER
+ressort à lames,fr,LEAF SPRING
+bras de suspension,fr,LOWER CONTROL ARM
+bras de suspension inférieur,fr,LOWER CONTROL ARM
+triangle de suspension,fr,LOWER CONTROL ARM
+silencieux,fr,MUFFLER
+silencieux d'échappement,fr,MUFFLER
+pot d'échappement,fr,MUFFLER
+filtre à huile,fr,OIL FILTER
+carter d'huile,fr,OIL PAN
+capteur de pression d'huile,fr,OIL PRESSURE SENSOR
+sonde de pression d'huile,fr,OIL PRESSURE SENSOR
+vase d'expansion,fr,OVERFLOW TANK
+sonde lambda,fr,OXYGEN SENSOR
+capteur d'oxygène,fr,OXYGEN SENSOR
+sonde à oxygène,fr,OXYGEN SENSOR
+piston moteur,fr,PISTON
+plateau de pression,fr,PRESSURE PLATE
+mécanisme d'embrayage,fr,PRESSURE PLATE
+radiateur,fr,RADIATOR
+radiateur moteur,fr,RADIATOR
+ventilateur de radiateur,fr,RADIATOR FAN
+ventilateur moteur,fr,RADIATOR FAN
+durite de radiateur,fr,RADIATOR HOSE
+durite,fr,RADIATOR HOSE
+autoradio,fr,RADIO
+jante,fr,RIM
+jante alu,fr,RIM
+pommeau de levier de vitesse,fr,SHIFT KNOB
+pommeau de vitesse,fr,SHIFT KNOB
+rétroviseur,fr,SIDE MIRROR
+rétroviseur extérieur,fr,SIDE MIRROR
+rétroviseur latéral,fr,SIDE MIRROR
+bougie d'allumage,fr,SPARK PLUG
+bougie,fr,SPARK PLUG
+aileron,fr,SPOILER
+becquet,fr,SPOILER
+démarreur,fr,STARTER
+feu arrière,fr,TAILLIGHTS
+feux arrière,fr,TAILLIGHTS
+thermostat moteur,fr,THERMOSTAT
+convertisseur de couple,fr,TORQUE CONVERTER
+boîte de vitesses,fr,TRANSMISSION
+servofrein,fr,VACUUM BRAKE BOOSTER
+servo-frein,fr,VACUUM BRAKE BOOSTER
+poussoir de soupape,fr,VALVE LIFTER
+poussoir hydraulique,fr,VALVE LIFTER
+pompe à eau,fr,WATER PUMP
+lève-vitre,fr,WINDOW REGULATOR
+lève-vitre électrique,fr,WINDOW REGULATOR

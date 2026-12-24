@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "_parts.html" import part_card, type_options %}
+{% block title %}Catalogue{% endblock %}
+{% block main %}
+<h1>Catalogue</h1>
+<form class="filters card" method="get" action="/parts" role="search">
+  <div><label for="fq">Words or number</label><input type="search" id="fq" name="q" value="{{ q }}" maxlength="100"></div>
+  <div><label for="ftype">Part type</label><select id="ftype" name="type"><option value="">All types</option>{{ type_options(types, type) }}</select></div>
+  <div><label for="fbrand">Brand</label><select id="fbrand" name="brand"><option value="">All brands</option>{% for b in brands %}<option{% if b == brand %} selected{% endif %}>{{ b }}</option>{% endfor %}</select></div>
+  <div class="filter-go"><button class="main-button" type="submit">Show</button>{% if q or type or brand %} <a class="secondary" href="/parts">Clear</a>{% endif %}</div>
+  {% if user %}<label class="check"><input type="checkbox" name="hidden" value="true"{% if hidden %} checked{% endif %}> Also show hidden parts</label>{% endif %}
+</form>
+<p role="status">{{ "{:,}".format(total) }} part{{ "" if total == 1 else "s" }}{% if pages > 1 %}, page {{ page }} of {{ pages }}{% endif %}</p>
+{% if rows %}
+<ul class="cards">{% for p in rows %}{{ part_card(p, "h2") }}{% endfor %}</ul>
+{% else %}
+<div class="card"><p>Nothing found. Use fewer words, or another part type.</p><p><a href="/parts">Show the whole catalogue</a></p></div>
+{% endif %}
+{% if pages > 1 %}
+{% macro to(n, text) %}<a class="secondary" href="/parts?{{ {'q': q, 'type': type, 'brand': brand, 'page': n} | urlencode }}{% if hidden %}&amp;hidden=true{% endif %}">{{ text }}</a>{% endmacro %}
+<nav class="pages" aria-label="Pages">
+  {% if page > 1 %}{{ to(page - 1, "Previous page") }}{% endif %}
+  {% if page < pages %}{{ to(page + 1, "Next page") }}{% endif %}
+</nav>
+{% endif %}
+{% endblock %}

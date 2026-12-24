@@ -1,0 +1,189 @@
+path,cls,best_train_sim
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\AIR COMPRESSOR\4.jpg,AIR COMPRESSOR,0.9445
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ALTERNATOR\2.jpg,ALTERNATOR,0.903
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BATTERY\1.jpg,BATTERY,0.7753
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BATTERY\2.jpg,BATTERY,0.9242
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BATTERY\3.jpg,BATTERY,0.9024
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BATTERY\4.jpg,BATTERY,0.8643
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BATTERY\5.jpg,BATTERY,0.9344
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE CALIPER\1.jpg,BRAKE CALIPER,0.9073
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE CALIPER\2.jpg,BRAKE CALIPER,0.8642
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE CALIPER\3.jpg,BRAKE CALIPER,0.7657
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE CALIPER\4.jpg,BRAKE CALIPER,0.8955
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE CALIPER\5.jpg,BRAKE CALIPER,0.9271
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE PAD\1.jpg,BRAKE PAD,0.9351
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE PAD\2.jpg,BRAKE PAD,0.8876
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE PAD\3.jpg,BRAKE PAD,0.9107
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE PAD\4.jpg,BRAKE PAD,0.9323
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE PAD\5.jpg,BRAKE PAD,0.8827
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE ROTOR\1.jpg,BRAKE ROTOR,0.8956
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE ROTOR\2.jpg,BRAKE ROTOR,0.948
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE ROTOR\4.jpg,BRAKE ROTOR,0.9127
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\BRAKE ROTOR\5.jpg,BRAKE ROTOR,0.8622
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CAMSHAFT\5.jpg,CAMSHAFT,0.9469
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CARBERATOR\2.jpg,CARBERATOR,0.8731
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CARBERATOR\3.jpg,CARBERATOR,0.9356
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CARBERATOR\4.jpg,CARBERATOR,0.8551
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CARBERATOR\5.jpg,CARBERATOR,0.9483
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CLUTCH PLATE\1.jpg,CLUTCH PLATE,0.9342
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CLUTCH PLATE\3.jpg,CLUTCH PLATE,0.9185
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CLUTCH PLATE\4.jpg,CLUTCH PLATE,0.8615
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CLUTCH PLATE\5.jpg,CLUTCH PLATE,0.8453
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\COIL SPRING\1.jpg,COIL SPRING,0.9405
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\COIL SPRING\2.jpg,COIL SPRING,0.8723
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\COIL SPRING\4.jpg,COIL SPRING,0.9287
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CRANKSHAFT\3.jpg,CRANKSHAFT,0.944
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CRANKSHAFT\4.jpg,CRANKSHAFT,0.9314
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CRANKSHAFT\5.jpg,CRANKSHAFT,0.8796
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CYLINDER HEAD\2.jpg,CYLINDER HEAD,0.8345
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CYLINDER HEAD\3.jpg,CYLINDER HEAD,0.9234
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CYLINDER HEAD\4.jpg,CYLINDER HEAD,0.895
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\CYLINDER HEAD\5.jpg,CYLINDER HEAD,0.9485
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\DISTRIBUTOR\1.jpg,DISTRIBUTOR,0.9295
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\DISTRIBUTOR\3.jpg,DISTRIBUTOR,0.9483
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\DISTRIBUTOR\4.jpg,DISTRIBUTOR,0.8908
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ENGINE BLOCK\2.jpg,ENGINE BLOCK,0.9367
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ENGINE BLOCK\4.jpg,ENGINE BLOCK,0.8399
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ENGINE VALVE\1.jpg,ENGINE VALVE,0.9399
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ENGINE VALVE\2.jpg,ENGINE VALVE,0.9473
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\ENGINE VALVE\4.jpg,ENGINE VALVE,0.9446
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUEL INJECTOR\1.jpg,FUEL INJECTOR,0.94
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUEL INJECTOR\2.jpg,FUEL INJECTOR,0.9143
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUEL INJECTOR\3.jpg,FUEL INJECTOR,0.9066
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUEL INJECTOR\5.jpg,FUEL INJECTOR,0.9458
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUSE BOX\1.jpg,FUSE BOX,0.7641
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUSE BOX\2.jpg,FUSE BOX,0.8895
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUSE BOX\3.jpg,FUSE BOX,0.8689
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUSE BOX\4.jpg,FUSE BOX,0.8813
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\FUSE BOX\5.jpg,FUSE BOX,0.8733
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\GAS CAP\1.jpg,GAS CAP,0.8763
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\GAS CAP\2.jpg,GAS CAP,0.8314
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\GAS CAP\3.jpg,GAS CAP,0.9321
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\GAS CAP\4.jpg,GAS CAP,0.8754
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\GAS CAP\5.jpg,GAS CAP,0.9
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\HEADLIGHTS\1.jpg,HEADLIGHTS,0.9021
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\HEADLIGHTS\2.jpg,HEADLIGHTS,0.9128
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\HEADLIGHTS\3.jpg,HEADLIGHTS,0.9033
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\HEADLIGHTS\4.jpg,HEADLIGHTS,0.9342
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\HEADLIGHTS\5.jpg,HEADLIGHTS,0.8425
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IDLER ARM\1.jpg,IDLER ARM,0.9248
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IDLER ARM\2.jpg,IDLER ARM,0.9042
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IDLER ARM\3.jpg,IDLER ARM,0.9328
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IDLER ARM\4.jpg,IDLER ARM,0.9324
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IDLER ARM\5.jpg,IDLER ARM,0.9249
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IGNITION COIL\1.jpg,IGNITION COIL,0.8864
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IGNITION COIL\2.jpg,IGNITION COIL,0.9046
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IGNITION COIL\3.jpg,IGNITION COIL,0.9469
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IGNITION COIL\4.jpg,IGNITION COIL,0.9444
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\IGNITION COIL\5.jpg,IGNITION COIL,0.9408
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\INSTRUMENT CLUSTER\1.jpg,INSTRUMENT CLUSTER,0.9216
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\INSTRUMENT CLUSTER\2.jpg,INSTRUMENT CLUSTER,0.9155
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\INSTRUMENT CLUSTER\3.jpg,INSTRUMENT CLUSTER,0.8674
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\INSTRUMENT CLUSTER\4.jpg,INSTRUMENT CLUSTER,0.9165
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\INSTRUMENT CLUSTER\5.jpg,INSTRUMENT CLUSTER,0.906
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LEAF SPRING\1.jpg,LEAF SPRING,0.8595
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LEAF SPRING\2.jpg,LEAF SPRING,0.8339
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LEAF SPRING\3.jpg,LEAF SPRING,0.8683
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LEAF SPRING\4.jpg,LEAF SPRING,0.9364
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LEAF SPRING\5.jpg,LEAF SPRING,0.8899
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LOWER CONTROL ARM\3.jpg,LOWER CONTROL ARM,0.9177
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LOWER CONTROL ARM\4.jpg,LOWER CONTROL ARM,0.9014
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\LOWER CONTROL ARM\5.jpg,LOWER CONTROL ARM,0.8958
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\MUFFLER\1.jpg,MUFFLER,0.9096
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\MUFFLER\2.jpg,MUFFLER,0.8223
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\MUFFLER\3.jpg,MUFFLER,0.8829
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\MUFFLER\4.jpg,MUFFLER,0.9147
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\MUFFLER\5.jpg,MUFFLER,0.9076
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL FILTER\1.jpg,OIL FILTER,0.913
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL FILTER\2.jpg,OIL FILTER,0.8698
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL FILTER\3.jpg,OIL FILTER,0.8177
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL FILTER\4.jpg,OIL FILTER,0.8887
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL FILTER\5.jpg,OIL FILTER,0.9157
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PAN\1.jpg,OIL PAN,0.8456
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PAN\2.jpg,OIL PAN,0.932
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PAN\3.jpg,OIL PAN,0.9164
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PAN\4.jpg,OIL PAN,0.8471
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PAN\5.jpg,OIL PAN,0.9062
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OIL PRESSURE SENSOR\5.jpg,OIL PRESSURE SENSOR,0.9271
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OVERFLOW TANK\1.jpg,OVERFLOW TANK,0.8074
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OVERFLOW TANK\2.jpg,OVERFLOW TANK,0.9234
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OVERFLOW TANK\3.jpg,OVERFLOW TANK,0.8909
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OVERFLOW TANK\4.jpg,OVERFLOW TANK,0.9314
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OXYGEN SENSOR\1.jpg,OXYGEN SENSOR,0.941
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OXYGEN SENSOR\3.jpg,OXYGEN SENSOR,0.9378
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OXYGEN SENSOR\4.jpg,OXYGEN SENSOR,0.9229
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\OXYGEN SENSOR\5.jpg,OXYGEN SENSOR,0.8911
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PISTON\1.jpg,PISTON,0.927
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PISTON\2.jpg,PISTON,0.861
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PISTON\3.jpg,PISTON,0.7498
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PISTON\4.jpg,PISTON,0.9065
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PISTON\5.jpg,PISTON,0.9385
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PRESSURE PLATE\1.jpg,PRESSURE PLATE,0.9306
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\PRESSURE PLATE\3.jpg,PRESSURE PLATE,0.9355
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR\1.jpg,RADIATOR,0.9113
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR\3.jpg,RADIATOR,0.9294
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR\4.jpg,RADIATOR,0.9408
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR\5.jpg,RADIATOR,0.8927
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR FAN\1.jpg,RADIATOR FAN,0.9107
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR FAN\3.jpg,RADIATOR FAN,0.929
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR FAN\4.jpg,RADIATOR FAN,0.934
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR HOSE\1.jpg,RADIATOR HOSE,0.8827
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR HOSE\2.jpg,RADIATOR HOSE,0.8696
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR HOSE\3.jpg,RADIATOR HOSE,0.9363
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR HOSE\4.jpg,RADIATOR HOSE,0.871
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIATOR HOSE\5.jpg,RADIATOR HOSE,0.8854
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIO\1.jpg,RADIO,0.8663
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIO\2.jpg,RADIO,0.7823
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIO\3.jpg,RADIO,0.8701
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIO\4.jpg,RADIO,0.9031
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RADIO\5.jpg,RADIO,0.8346
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RIM\1.jpg,RIM,0.9242
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RIM\3.jpg,RIM,0.939
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\RIM\4.jpg,RIM,0.839
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SHIFT KNOB\1.jpg,SHIFT KNOB,0.9145
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SHIFT KNOB\2.jpg,SHIFT KNOB,0.9058
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SHIFT KNOB\3.jpg,SHIFT KNOB,0.8935
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SHIFT KNOB\4.jpg,SHIFT KNOB,0.9016
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SHIFT KNOB\5.jpg,SHIFT KNOB,0.8623
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SIDE MIRROR\1.jpg,SIDE MIRROR,0.8793
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SIDE MIRROR\2.jpg,SIDE MIRROR,0.8899
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SIDE MIRROR\3.jpg,SIDE MIRROR,0.8668
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SIDE MIRROR\4.jpg,SIDE MIRROR,0.9068
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SIDE MIRROR\5.jpg,SIDE MIRROR,0.834
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPARK PLUG\2.jpg,SPARK PLUG,0.8467
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPARK PLUG\3.jpg,SPARK PLUG,0.9174
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPARK PLUG\4.jpg,SPARK PLUG,0.8949
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPARK PLUG\5.jpg,SPARK PLUG,0.931
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPOILER\1.jpg,SPOILER,0.917
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPOILER\2.jpg,SPOILER,0.8917
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\SPOILER\4.jpg,SPOILER,0.9251
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\STARTER\1.jpg,STARTER,0.9273
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\STARTER\3.jpg,STARTER,0.918
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\STARTER\4.jpg,STARTER,0.9283
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TAILLIGHTS\1.jpg,TAILLIGHTS,0.8729
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TAILLIGHTS\2.jpg,TAILLIGHTS,0.9192
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TAILLIGHTS\3.jpg,TAILLIGHTS,0.9166
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TAILLIGHTS\4.jpg,TAILLIGHTS,0.9051
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TAILLIGHTS\5.jpg,TAILLIGHTS,0.8855
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\THERMOSTAT\1.jpg,THERMOSTAT,0.9347
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\THERMOSTAT\2.jpg,THERMOSTAT,0.9492
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TORQUE CONVERTER\1.jpg,TORQUE CONVERTER,0.8999
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TORQUE CONVERTER\2.jpg,TORQUE CONVERTER,0.8485
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TORQUE CONVERTER\3.jpg,TORQUE CONVERTER,0.9443
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TORQUE CONVERTER\5.jpg,TORQUE CONVERTER,0.8718
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TRANSMISSION\1.jpg,TRANSMISSION,0.9376
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TRANSMISSION\2.jpg,TRANSMISSION,0.8726
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TRANSMISSION\3.jpg,TRANSMISSION,0.8987
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TRANSMISSION\4.jpg,TRANSMISSION,0.929
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\TRANSMISSION\5.jpg,TRANSMISSION,0.8886
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\VACUUM BRAKE BOOSTER\2.jpg,VACUUM BRAKE BOOSTER,0.9306
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\VACUUM BRAKE BOOSTER\3.jpg,VACUUM BRAKE BOOSTER,0.9467
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\VACUUM BRAKE BOOSTER\5.jpg,VACUUM BRAKE BOOSTER,0.9447
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WATER PUMP\1.jpg,WATER PUMP,0.9492
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WATER PUMP\2.jpg,WATER PUMP,0.9382
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WATER PUMP\4.jpg,WATER PUMP,0.8645
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WINDOW REGULATOR\1.jpg,WINDOW REGULATOR,0.9255
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WINDOW REGULATOR\2.jpg,WINDOW REGULATOR,0.943
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WINDOW REGULATOR\3.jpg,WINDOW REGULATOR,0.9443
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WINDOW REGULATOR\4.jpg,WINDOW REGULATOR,0.9361
+E:\Car\car-part-retrieval\data\raw\kaggle_50_car_parts\valid\WINDOW REGULATOR\5.jpg,WINDOW REGULATOR,0.8963

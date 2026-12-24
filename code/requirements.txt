@@ -1,0 +1,44 @@
+# Use a fresh virtual environment (Python 3.12 or newer):  python -m pip install -r requirements.txt
+
+# --- the web app and find_car_part.py
+fastapi                # web pages and JSON API
+uvicorn                # web server
+jinja2                 # page templates
+python-multipart       # photo and file uploads
+open_clip_torch        # CLIP photo vectors (installs torch; torch also trains the adapter)
+faiss-cpu              # search for the nearest vectors
+sentence-transformers  # BGE-M3 text vectors
+rapidocr               # runs the PP-OCRv6 label reader (scripts/24_label_photo_test.py --get-models gets the files)
+onnxruntime            # engine of the label reader
+ultralytics            # YOLOv8: finds and crops the part in the photo, and its training
+numpy
+pandas
+pillow
+pyyaml
+tqdm
+
+# --- only the study steps in scripts/
+paddlepaddle           # PaddleOCR (steps 15 and 21)
+paddleocr
+matplotlib             # charts
+scikit-learn           # keyword baseline in step 20
+duckdb                 # reads the big search files in step 19
+
+# --- tests and releases (python pipeline.py)
+pytest
+pytest-cov
+pytest-xdist
+playwright             # tests in a real browser; uses the installed Google Chrome
+httpx
+ruff
+radon
+
+# Tested with these versions (Python 3.13, Windows 11). The list above has no versions, so it also installs on
+# other computers; use these when you need exactly the same environment:
+#   fastapi==0.168.4            uvicorn==0.58.0          jinja2==3.1.6            python-multipart==0.0.37
+#   open_clip_torch==4.2.2      torch==2.15.0            faiss-cpu==1.16.0        sentence-transformers==6.3.0
+#   rapidocr==3.10.1            onnxruntime==1.32.0      ultralytics==8.4.226     numpy==2.3.5
+#   pandas==3.1.2               pillow==13.0.0           pyyaml==6.0.2            tqdm==4.70.1
+#   paddlepaddle==3.3.1         paddleocr==3.8.0         matplotlib==3.11.2       scikit-learn==1.9.1
+#   duckdb==2.0.1               pytest==9.2.0            pytest-cov==7.1.0        pytest-xdist==3.9.0
+#   playwright==1.66.1          httpx==0.29.0            ruff==0.17.8             radon==6.0.1

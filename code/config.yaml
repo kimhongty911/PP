@@ -1,0 +1,13 @@
+no_match_threshold: 0.92
+no_match_status: final
+adapter_threshold: 0.83
+adapter_status: tuned on clean valid, 10 folds, target FAR <= 10% (scripts/12_senior_vs_ours.py)
+text_threshold: 0.585
+text_status: BGE-M3 line, tuned on 25 part types, FAR <= 10% (scripts/17_typed_search_test.py)
+text_threshold_real: 0.605
+text_real_status: 'BGE-M3 line for the real catalogue: lowest t with FAR <= 10% on
+  378 real searches of the tuning half that must get No Match (scripts/20_real_typed_search_test.py)'
+real_photo_threshold_original: 0.735
+real_photo_threshold_vitl14: 0.655
+real_photo_status: 'lower limit for phone photos: lowest t with FAR <= 10% on 998
+  customer photos of the tuning half (scripts/24_label_photo_test.py --limit)'

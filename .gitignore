@@ -1,7 +1,36 @@
+# Datasets and generated files: re-create them with the scripts (see README run order)
 data/raw/*
 data/processed/*
 outputs/*
 !**/.gitkeep
-__pycache__/
+datasets/
+
+# Model weights and FAISS indexes (large; share them by Drive / Hugging Face instead)
 *.pt
 *.index
+
+# Demo photos and your own photos: only the README is shared
+demo/*
+!demo/README.md
+
+# Report and slides are shared by Drive, not on GitHub
+report/
+slides/
+
+# Python and editor files
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.vscode/
+
+# packages of the web app (npm install makes them again)
+node_modules/
+
+# web app: databases, backups, uploaded photos, builds and logs
+webapp/var/
+.coverage
+
+# Amazon listings and searches: used for our tests only, not shared (docs/REAL_DATA.md); step 19 makes them again
+data/catalogue/real_shop_catalogue.csv
+data/catalogue/real_queries.csv

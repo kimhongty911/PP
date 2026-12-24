@@ -1,0 +1,10 @@
+[
+  { "id": 1, "kind": "photo", "file": "1_battery.jpg", "title": "A clean photo", "point": "Without a label, the look of the part gives the part type.", "expect": { "part_type": "BATTERY" } },
+  { "id": 2, "kind": "photo", "file": "2_oil_filter_label.jpg", "title": "A photo with a label", "point": "A part number on the label gives the exact part and its price.", "expect": { "part_number": "PH4967" } },
+  { "id": 3, "kind": "photo", "file": "3_whole_car.jpg", "title": "A car in the street", "point": "YOLOv8 finds the headlight and cuts it out. The whole photo alone gives no answer.", "expect": { "part_type": "HEADLIGHTS" } },
+  { "id": 4, "kind": "photo", "file": "filters_and_spark_plug.jpg", "title": "Three parts in one photo", "point": "The photo is not clear, so the system does not guess.", "expect": { "no_match": true } },
+  { "id": 5, "kind": "text", "text": "front brake pads", "title": "Words in English", "point": "A known name of a part is enough.", "expect": { "part_type": "BRAKE PAD" } },
+  { "id": 6, "kind": "text", "text": "filtre a huile", "title": "Words in French", "point": "“Filtre à huile” is French for oil filter. It also works without the accent.", "expect": { "part_type": "OIL FILTER" } },
+  { "id": 7, "kind": "text", "text": "0280156017", "title": "A number with one wrong digit", "point": "The system finds the closest real number and asks you to compare.", "expect": { "part_number": "0280156007" } },
+  { "id": 8, "kind": "text", "text": "iphone 7 plus battery case", "title": "Something the shop does not sell", "point": "“Battery” is in the text, but this is not a car part.", "expect": { "no_match": true } }
+]

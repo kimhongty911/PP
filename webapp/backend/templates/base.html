@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Find a part{% endblock %} · Car Part Finder</title>
+  <meta name="description" content="Find a car part from a photo, a part number or its name.">
+  <meta name="theme-color" content="#0F1B2B">
+  <link rel="icon" href="/static/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css?v={{ version }}">
+  <script src="/static/app.js?v={{ version }}" defer></script>
+</head>
+<body{% if user %} data-staff{% endif %}>
+<a class="skip" href="#main">Skip to the content</a>
+{% macro link(href, text, here) %}<a href="{{ href }}"{% if here %} aria-current="page"{% endif %}>{{ text }}</a>{% endmacro %}
+{% set path = request.url.path %}
+<header class="top">
+  {% if env != "prod" %}<p class="ribbon">{{ "Test system for users (UAT)" if env == "uat" else "Developer system (DEV)" }}: data here is not real shop data</p>{% endif %}
+  <div class="wrap top-row">
+    <a class="brand" href="/"><img src="/static/icon.svg" alt="" width="36" height="36"><span>Car Part Finder</span></a>
+    <nav aria-label="Main">
+      {{ link("/", "Find a part", path == "/" or path.startswith("/search")) }}
+      {{ link("/parts", "Catalogue", path.startswith("/parts")) }}
+      {{ link("/help", "Help", path == "/help") }}
+      {{ link("/staff" if user else "/login", "Shop staff", path.startswith(("/staff", "/admin", "/login"))) }}
+    </nav>
+  </div>
+</header>
+{% if user %}
+<div class="staffbar" role="region" aria-label="Staff menu">
+  <div class="wrap staff-row">
+    <nav aria-label="Shop staff">
+      {{ link("/staff", "Dashboard", path == "/staff") }}
+      {{ link("/staff/reviews", "To check", path == "/staff/reviews") }}
+      {{ link("/staff/parts/new", "Add a part", path == "/staff/parts/new") }}
+      {{ link("/staff/photos", "Shop photos", path == "/staff/photos") }}
+      {{ link("/staff/import", "CSV files", path.startswith("/staff/import")) }}
+      {% if user.role == "admin" %}{{ link("/admin/system", "System", path.startswith("/admin")) }}{% endif %}
+    </nav>
+    <form action="/logout" method="post"><input type="hidden" name="csrf" value="{{ user.csrf_token }}">
+      <span class="who">{{ user.username }}</span> <button class="quiet" type="submit">Sign out</button></form>
+  </div>
+</div>
+{% endif %}
+<main id="main" class="wrap" tabindex="-1">
+{% if user %}
+<div id="alerts" role="status" aria-live="polite">
+  {% for a in open_alerts %}<p class="alert {{ a.level }}"><strong>{{ "Problem" if a.level == "critical" else "Warning" }}:</strong> {{ a.message }}</p>{% endfor %}
+</div>
+{% endif %}
+{% block main %}{% endblock %}
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <p>Car Part Finder {{ version }} · Project: Data Analysis and Machine Learning for Car Part Retrieval</p>
+    <p>Group 7, Project Practicum, Royal University of Phnom Penh</p>
+    <p>Catalogue: public Amazon.com listings (Amazon Reviews 2023), for study only. Nothing is for sale here.
+      <a href="/help#privacy">Your photos and privacy</a></p>
+  </div>
+</footer>
+</body>
+</html>

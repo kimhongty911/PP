@@ -1,0 +1,201 @@
+category,kind,query
+AIR COMPRESSOR,en_name,AC compressor
+AIR COMPRESSOR,en_desc,the part that makes the cabin air cold
+AIR COMPRESSOR,fr_name,compresseur de climatisation
+AIR COMPRESSOR,fr_desc,pièce qui fait souffler de l'air froid dans la voiture
+ALTERNATOR,en_name,alternator 12V
+ALTERNATOR,en_desc,keeps the battery full while you drive
+ALTERNATOR,fr_name,alternateur
+ALTERNATOR,fr_desc,recharge la batterie pendant que l'on roule
+BATTERY,en_name,car battery 12 volt
+BATTERY,en_desc,box of stored power for starting the car
+BATTERY,fr_name,batterie de voiture
+BATTERY,fr_desc,stocke l'électricité pour démarrer la voiture
+BRAKE CALIPER,en_name,brake caliper
+BRAKE CALIPER,en_desc,hydraulic clamp at the wheel that holds the brake pads
+BRAKE CALIPER,fr_name,étrier de frein
+BRAKE CALIPER,fr_desc,pince hydraulique de la roue qui tient les plaquettes
+BRAKE PAD,en_name,front brake pads
+BRAKE PAD,en_desc,friction blocks that rub on the disc to slow the car
+BRAKE PAD,fr_name,plaquettes de frein avant
+BRAKE PAD,fr_desc,garnitures qui frottent sur le disque pour ralentir
+BRAKE ROTOR,en_name,brake disc
+BRAKE ROTOR,en_desc,round metal disc that the pads squeeze
+BRAKE ROTOR,fr_name,disque de frein
+BRAKE ROTOR,fr_desc,disque en métal serré par les plaquettes
+CAMSHAFT,en_name,cam shaft
+CAMSHAFT,en_desc,long shaft with egg-shaped bumps that push the valves
+CAMSHAFT,fr_name,arbre à cames
+CAMSHAFT,fr_desc,arbre avec des cames qui ouvre les soupapes
+CARBERATOR,en_name,carburettor
+CARBERATOR,en_desc,old part on top of the engine with screws to set the idle
+CARBERATOR,fr_name,carburateur
+CARBERATOR,fr_desc,mélange l'air et l'essence sur les anciens moteurs
+CLUTCH PLATE,en_name,clutch disc
+CLUTCH PLATE,en_desc,worn disc that makes the clutch slip when it gets old
+CLUTCH PLATE,fr_name,disque d'embrayage
+CLUTCH PLATE,fr_desc,disque de friction entre le moteur et la boîte de vitesses
+COIL SPRING,en_name,suspension spring
+COIL SPRING,en_desc,spiral spring that holds up the car body
+COIL SPRING,fr_name,ressort hélicoïdal
+COIL SPRING,fr_desc,ressort en spirale de la suspension
+CRANKSHAFT,en_name,crank shaft
+CRANKSHAFT,en_desc,heavy shaft at the bottom of the engine that the pistons turn
+CRANKSHAFT,fr_name,vilebrequin
+CRANKSHAFT,fr_desc,transforme le mouvement des pistons en rotation
+CYLINDER HEAD,en_name,engine head
+CYLINDER HEAD,en_desc,heavy casting bolted on top of the block
+CYLINDER HEAD,fr_name,culasse
+CYLINDER HEAD,fr_desc,partie haute du moteur qui porte les soupapes
+DISTRIBUTOR,en_name,ignition distributor
+DISTRIBUTOR,en_desc,old-style cap and rotor that fires each spark plug
+DISTRIBUTOR,fr_name,allumeur
+DISTRIBUTOR,fr_desc,distribue l'étincelle à chaque cylindre
+ENGINE BLOCK,en_name,motor block
+ENGINE BLOCK,en_desc,big iron casting with the cylinder bores
+ENGINE BLOCK,fr_name,bloc moteur
+ENGINE BLOCK,fr_desc,corps principal du moteur avec les cylindres
+ENGINE VALVE,en_name,intake valve
+ENGINE VALVE,en_desc,small mushroom-shaped part that opens and closes the cylinder
+ENGINE VALVE,fr_name,soupape d'admission
+ENGINE VALVE,fr_desc,laisse entrer l'air et sortir les gaz du cylindre
+FUEL INJECTOR,en_name,petrol injector
+FUEL INJECTOR,en_desc,nozzle that squirts fuel into each cylinder
+FUEL INJECTOR,fr_name,injecteur de carburant
+FUEL INJECTOR,fr_desc,pulvérise l'essence dans le moteur
+FUSE BOX,en_name,fuse panel
+FUSE BOX,en_desc,panel full of small fuses and relays
+FUSE BOX,fr_name,boîte à fusibles
+FUSE BOX,fr_desc,protège les circuits électriques de la voiture
+GAS CAP,en_name,fuel tank cap
+GAS CAP,en_desc,lid that closes the petrol tank
+GAS CAP,fr_name,bouchon de réservoir
+GAS CAP,fr_desc,ferme le réservoir d'essence
+HEADLIGHTS,en_name,front headlamp
+HEADLIGHTS,en_desc,big lamp at the front so you can see in the dark
+HEADLIGHTS,fr_name,phare avant
+HEADLIGHTS,fr_desc,éclaire la route la nuit
+IDLER ARM,en_name,steering idler arm
+IDLER ARM,en_desc,arm that holds the right side of the steering rod
+IDLER ARM,fr_name,bras de renvoi de direction
+IDLER ARM,fr_desc,bras qui soutient la timonerie de direction
+IGNITION COIL,en_name,spark coil
+IGNITION COIL,en_desc,turns 12 volts into thousands of volts for the plugs
+IGNITION COIL,fr_name,bobine d'allumage
+IGNITION COIL,fr_desc,produit la haute tension pour les bougies
+INSTRUMENT CLUSTER,en_name,dashboard gauges
+INSTRUMENT CLUSTER,en_desc,panel behind the steering wheel with the speedometer and fuel gauge
+INSTRUMENT CLUSTER,fr_name,combiné d'instruments
+INSTRUMENT CLUSTER,fr_desc,affiche la vitesse et le niveau d'essence au conducteur
+LEAF SPRING,en_name,leaf spring pack
+LEAF SPRING,en_desc,stack of curved steel strips under a pickup truck
+LEAF SPRING,fr_name,ressort à lames
+LEAF SPRING,fr_desc,lames d'acier courbées pour la suspension des camions
+LOWER CONTROL ARM,en_name,lower wishbone
+LOWER CONTROL ARM,en_desc,A-shaped arm under the car that holds the bottom of the wheel
+LOWER CONTROL ARM,fr_name,bras de suspension inférieur
+LOWER CONTROL ARM,fr_desc,relie le moyeu de la roue au châssis
+MUFFLER,en_name,exhaust silencer
+MUFFLER,en_desc,big can at the back of the exhaust that cuts the noise
+MUFFLER,fr_name,silencieux d'échappement
+MUFFLER,fr_desc,rend l'échappement moins bruyant
+OIL FILTER,en_name,engine oil filter
+OIL FILTER,en_desc,small can you change at every oil service
+OIL FILTER,fr_name,filtre à huile
+OIL FILTER,fr_desc,retient les saletés de l'huile moteur
+OIL PAN,en_name,oil sump
+OIL PAN,en_desc,metal bowl with the drain plug at the bottom of the motor
+OIL PAN,fr_name,carter d'huile
+OIL PAN,fr_desc,bac sous le moteur qui contient l'huile
+OIL PRESSURE SENSOR,en_name,oil pressure switch
+OIL PRESSURE SENSOR,en_desc,small switch screwed into the block for the red oil lamp
+OIL PRESSURE SENSOR,fr_name,capteur de pression d'huile
+OIL PRESSURE SENSOR,fr_desc,allume le voyant d'huile quand la pression baisse
+OVERFLOW TANK,en_name,coolant reservoir
+OVERFLOW TANK,en_desc,see-through bottle with MIN and MAX marks for coolant
+OVERFLOW TANK,fr_name,vase d'expansion
+OVERFLOW TANK,fr_desc,réservoir en plastique pour le liquide de refroidissement
+OXYGEN SENSOR,en_name,lambda sensor
+OXYGEN SENSOR,en_desc,probe in the exhaust pipe that checks if the fuel mix is rich or lean
+OXYGEN SENSOR,fr_name,sonde lambda
+OXYGEN SENSOR,fr_desc,mesure l'oxygène dans les gaz d'échappement
+PISTON,en_name,engine piston
+PISTON,en_desc,round metal plug with rings that the explosion pushes down
+PISTON,fr_name,piston moteur
+PISTON,fr_desc,monte et descend dans le cylindre
+PRESSURE PLATE,en_name,clutch cover
+PRESSURE PLATE,en_desc,spring plate that squeezes the clutch disc against the flywheel
+PRESSURE PLATE,fr_name,mécanisme d'embrayage
+PRESSURE PLATE,fr_desc,plateau qui presse le disque d'embrayage contre le volant moteur
+RADIATOR,en_name,engine radiator
+RADIATOR,en_desc,thin finned panel at the front of the car that the coolant flows through
+RADIATOR,fr_name,radiateur moteur
+RADIATOR,fr_desc,refroidit l'eau chaude du moteur
+RADIATOR FAN,en_name,cooling fan
+RADIATOR FAN,en_desc,electric fan that switches on when the car is hot in traffic
+RADIATOR FAN,fr_name,ventilateur de radiateur
+RADIATOR FAN,fr_desc,souffle de l'air à travers le radiateur
+RADIATOR HOSE,en_name,coolant hose
+RADIATOR HOSE,en_desc,thick rubber tube on the cooling system
+RADIATOR HOSE,fr_name,durite de radiateur
+RADIATOR HOSE,fr_desc,tuyau en caoutchouc du liquide de refroidissement
+RADIO,en_name,car stereo
+RADIO,en_desc,head unit with Bluetooth and FM
+RADIO,fr_name,autoradio
+RADIO,fr_desc,joue la musique et la radio FM dans la voiture
+RIM,en_name,alloy wheel
+RIM,en_desc,round metal part that the tyre is mounted on
+RIM,fr_name,jante alu
+RIM,fr_desc,roue en métal qui porte le pneu
+SHIFT KNOB,en_name,gear stick knob
+SHIFT KNOB,en_desc,ball you hold to change gear
+SHIFT KNOB,fr_name,pommeau de levier de vitesse
+SHIFT KNOB,fr_desc,poignée en haut du levier de vitesses
+SIDE MIRROR,en_name,wing mirror
+SIDE MIRROR,en_desc,mirror outside the door to see behind
+SIDE MIRROR,fr_name,rétroviseur extérieur
+SIDE MIRROR,fr_desc,miroir sur la portière pour voir derrière
+SPARK PLUG,en_name,ignition plug
+SPARK PLUG,en_desc,makes the spark that burns the fuel
+SPARK PLUG,fr_name,bougie d'allumage
+SPARK PLUG,fr_desc,fait l'étincelle qui brûle l'essence
+SPOILER,en_name,rear wing
+SPOILER,en_desc,sporty fin on the back of the trunk
+SPOILER,fr_name,aileron arrière
+SPOILER,fr_desc,aileron sur le coffre pour l'appui aérodynamique
+STARTER,en_name,starter motor
+STARTER,en_desc,motor that clicks and spins when you turn the key
+STARTER,fr_name,démarreur
+STARTER,fr_desc,moteur électrique qui lance le moteur
+TAILLIGHTS,en_name,rear light
+TAILLIGHTS,en_desc,red lamp at the back of the car
+TAILLIGHTS,fr_name,feu arrière
+TAILLIGHTS,fr_desc,lampe rouge à l'arrière de la voiture
+THERMOSTAT,en_name,coolant thermostat
+THERMOSTAT,en_desc,valve that opens when the engine is warm
+THERMOSTAT,fr_name,thermostat d'eau
+THERMOSTAT,fr_desc,vanne qui s'ouvre quand le moteur est chaud
+TORQUE CONVERTER,en_name,automatic gearbox converter
+TORQUE CONVERTER,en_desc,doughnut-shaped part full of oil in front of an automatic gearbox
+TORQUE CONVERTER,fr_name,convertisseur de couple
+TORQUE CONVERTER,fr_desc,relie le moteur à la boîte automatique par l'huile
+TRANSMISSION,en_name,gearbox
+TRANSMISSION,en_desc,box of gears behind the engine for manual or automatic cars
+TRANSMISSION,fr_name,boîte de vitesses
+TRANSMISSION,fr_desc,change les rapports et envoie la puissance aux roues
+VACUUM BRAKE BOOSTER,en_name,brake servo
+VACUUM BRAKE BOOSTER,en_desc,round black drum behind the brake pedal
+VACUUM BRAKE BOOSTER,fr_name,servofrein
+VACUUM BRAKE BOOSTER,fr_desc,utilise le vide du moteur pour aider à freiner
+VALVE LIFTER,en_name,hydraulic tappet
+VALVE LIFTER,en_desc,sits between the cam and the valve
+VALVE LIFTER,fr_name,poussoir de soupape
+VALVE LIFTER,fr_desc,pièce entre la came et la soupape
+WATER PUMP,en_name,coolant pump
+WATER PUMP,en_desc,belt-driven pump that keeps the engine water flowing
+WATER PUMP,fr_name,pompe à eau
+WATER PUMP,fr_desc,fait circuler le liquide de refroidissement dans le moteur
+WINDOW REGULATOR,en_name,window lifter
+WINDOW REGULATOR,en_desc,mechanism inside the door that moves the glass up and down
+WINDOW REGULATOR,fr_name,lève-vitre
+WINDOW REGULATOR,fr_desc,monte et descend la vitre de la portière

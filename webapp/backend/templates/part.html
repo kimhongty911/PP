@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% from "_parts.html" import part_card, csrf %}
+{% block title %}{{ part.part_number }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="/parts">Catalogue</a> · <a href="/parts?type={{ part.type_code | urlencode }}">{{ part.type_name }}</a></p>
+<article class="card part-page">
+  <img src="/parts/{{ part.part_id }}/photo" alt="{{ part.type_name }} {{ part.part_number }}" width="320" height="320">
+  <div>
+    <h1 class="part-number">{{ part.part_number }}</h1>
+    <p class="part-title">{{ part.name }}</p>
+    {% set level, words = part.stock_quantity | stock %}
+    <p class="part-facts big">{% if part.price_usd is not none %}<strong>{{ part.price_usd | money }}</strong>{% else %}<span>Ask the shop for the price</span>{% endif %} <span class="stock {{ level }}">{{ words }}</span></p>
+    <dl class="facts">
+      <dt>Type</dt><dd>{{ part.type_name }}</dd>
+      {% if part.brand %}<dt>Brand</dt><dd>{{ part.brand }}</dd>{% endif %}
+      {% if fits or part.fit_note %}<dt>Fits</dt><dd>{% if fits %}<ul>{% for f in fits %}<li>{{ f.make }} {{ f.model }}, {{ f.year_from }} to {{ f.year_to }}</li>{% endfor %}</ul>{% else %}{{ part.fit_note }}{% endif %}</dd>{% endif %}
+      {% if part.rating is not none %}<dt>Rating</dt><dd>{{ part.rating }} of 5 ({{ "{:,}".format(part.rating_count) }} ratings)</dd>{% endif %}
+      {% if part.source %}<dt>Source</dt><dd>{{ part.source }}</dd>{% endif %}
+    </dl>
+    {% if part.description %}<p>{{ part.description }}</p>{% endif %}
+    {% if user %}
+    <div class="row staff-tools"><a class="secondary" href="/staff/parts/{{ part.part_id }}">Change this part</a>
+      <form action="/staff/parts/{{ part.part_id }}/visible" method="post">{{ csrf(user) }}
+        <button class="secondary" name="visible" value="{{ 'false' if part.is_active else 'true' }}">{{ "Hide from customers" if part.is_active else "Show to customers again" }}</button></form></div>
+    {% endif %}
+  </div>
+</article>
+{% if others %}
+<section aria-labelledby="more-title"><h2 id="more-title">Other parts of this type</h2>
+  <ul class="cards">{% for p in others %}{{ part_card(p) }}{% endfor %}</ul></section>
+{% endif %}
+{% endblock %}

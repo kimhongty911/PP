@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+{% block main %}
+<div class="head-row">
+  <h1>Dashboard</h1>
+  <nav class="periods" aria-label="Period">
+    {% for d in (7, 14, 30, 90) %}<a href="/staff?days={{ d }}"{% if d == days %} aria-current="true"{% endif %}>{{ d }} days</a>{% endfor %}
+  </nav>
+</div>
+{% if not totals.n %}
+<div class="card"><p>No searches in the last {{ days }} days. Do the first one: <a href="/">find a part</a>.</p></div>
+{% else %}
+<dl class="tiles">
+  <div class="tile"><dt>Searches</dt><dd>{{ "{:,}".format(totals.n) }}</dd><dd>{{ totals.photos }} by photo, {{ totals.n - totals.photos }} by text</dd></div>
+  <div class="tile"><dt>Answer found</dt><dd>{{ (100 * totals.matched / totals.n) | round | int }}%</dd><dd>{{ totals.n - totals.matched }} times “No match”</dd></div>
+  <div class="tile"><dt>Customers said “right”</dt>
+    {% set said = totals.said_right + totals.said_wrong %}<dd>{{ "%d%%" | format(100 * totals.said_right / said) if said else "–" }}</dd><dd>{{ totals.said_right }} of {{ said }} answers</dd></div>
+  <div class="tile"><dt>Average time</dt><dd>{{ "%.1f" | format(totals.mean_ms / 1000) }} s</dd><dd>per search</dd></div>
+  <div class="tile"><dt>To check</dt><dd>{{ open_reviews }}</dd><dd><a href="/staff/reviews">Open the list</a></dd></div>
+</dl>
+
+<figure class="card chart" data-chart="columns">
+  <figcaption><h2>Searches per day</h2></figcaption>
+  <div class="plot"></div>
+  <details><summary>Show the numbers</summary>
+    <div class="scroll"><table><thead><tr><th>Day</th><th>Found</th><th>No match</th></tr></thead><tbody>
+    {% for r in per_day %}<tr><th scope="row">{{ r.day }}</th><td>{{ r.matched }}</td><td>{{ r.no_match }}</td></tr>{% endfor %}
+    </tbody></table></div></details>
+</figure>
+<div class="two">
+  <figure class="card chart" data-chart="bars">
+    <figcaption><h2>What decided the answer</h2></figcaption>
+    <div class="plot"></div>
+    <details><summary>Show the numbers</summary>
+      <table><thead><tr><th>Evidence</th><th>Searches</th></tr></thead><tbody>
+      {% for r in routes %}<tr><th scope="row">{{ r.route | evidence }}</th><td>{{ r.n }}</td></tr>{% endfor %}
+      </tbody></table></details>
+  </figure>
+  <figure class="card chart" data-chart="bars">
+    <figcaption><h2>Most asked part types</h2></figcaption>
+    <div class="plot"></div>
+    <details><summary>Show the numbers</summary>
+      <table><thead><tr><th>Part type</th><th>Searches</th></tr></thead><tbody>
+      {% for r in top_types %}<tr><th scope="row">{{ r.display_name }}</th><td>{{ r.n }}</td></tr>{% endfor %}
+      </tbody></table></details>
+  </figure>
+</div>
+{% endif %}
+{% if recent %}
+<section class="card" aria-labelledby="recent-title">
+  <h2 id="recent-title">Last searches</h2>
+  <div class="scroll" tabindex="0" role="region" aria-label="Table of the last searches"><table class="list">
+    <thead><tr><th>Time</th><th>Search</th><th>Answer</th><th>Evidence</th><th class="num">Time taken</th><th>Customer</th></tr></thead>
+    <tbody>
+    {% for r in recent %}
+    <tr><td><a href="/search/{{ r.search_id }}">{{ r.created_at | day }}</a></td>
+      <td>{{ r.query_text | truncate(40, True) if r.kind == "text" else "Photo" }}</td>
+      <td>{{ r.type_name if r.status == "MATCH" else "No match" }}</td><td>{{ r.route | evidence }}</td>
+      <td class="num">{{ "%.1f" | format(r.duration_ms / 1000) }} s</td>
+      <td>{{ "" if r.is_right is none else "right" if r.is_right else "wrong" }}</td></tr>
+    {% endfor %}
+    </tbody></table></div>
+</section>
+{% endif %}
+{% endblock %}
