@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_parts.html" import csrf, type_options %}
+{% block title %}{{ "Change a part" if part_id else "Add a part" }}{% endblock %}
+{% block main %}
+<h1>{{ "Change part " ~ values.part_number if part_id else "Add a part" }}</h1>
+{% if error %}<p class="alert critical" role="alert" id="part-error">{{ error }}</p>{% endif %}
+{% if not is_active %}<p class="alert warning">Customers cannot see this part now.</p>{% endif %}
+<form class="card form" method="post" action="{{ '/staff/parts/%d' | format(part_id) if part_id else '/staff/parts/new' }}"{% if error %} aria-describedby="part-error"{% endif %}>
+  {{ csrf(user) }}
+  <div class="pair">
+    <div><label for="part_number">Part number <span class="must">needed</span></label>
+      <input id="part_number" name="part_number" value="{{ values.part_number }}" required maxlength="60" autocomplete="off"></div>
+    <div><label for="category">Part type <span class="must">needed</span></label>
+      <select id="category" name="category" required><option value="">Choose…</option>{{ type_options(types, values.category) }}</select></div>
+  </div>
+  <label for="name">Name <span class="must">needed</span></label>
+  <input id="name" name="name" value="{{ values.name }}" required maxlength="400">
+  <div class="pair">
+    <div><label for="brand">Brand</label>
+      <input id="brand" name="brand" value="{{ values.brand }}" maxlength="80" list="brands"><datalist id="brands">{% for b in brands %}<option value="{{ b }}"></option>{% endfor %}</datalist></div>
+    <div><label for="price_usd">Price in US dollars</label>
+      <input id="price_usd" name="price_usd" value="{{ values.price_usd }}" inputmode="decimal" autocomplete="off"></div>
+    <div><label for="stock_quantity">Pieces in stock</label>
+      <input id="stock_quantity" name="stock_quantity" value="{{ values.stock_quantity }}" inputmode="numeric" autocomplete="off" aria-describedby="stock-hint">
+      <p class="hint" id="stock-hint">Leave it empty when you do not know.</p></div>
+  </div>
+  <label for="fits">Fits these cars</label>
+  <input id="fits" name="fits" value="{{ values.fits }}" aria-describedby="fits-hint">
+  <p class="hint" id="fits-hint">For example: Toyota Camry 2012-2017; Lexus ES 2013-2018</p>
+  <label for="description">Description</label>
+  <textarea id="description" name="description" rows="4" maxlength="2000">{{ values.description }}</textarea>
+  <p class="row"><button class="main-button" type="submit">Save</button>
+    <a class="secondary" href="{{ '/parts/%d' | format(part_id) if part_id else '/staff' }}">Cancel</a></p>
+</form>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}Help{% endblock %}
+{% block main %}
+<h1>Help</h1>
+<section class="card prose" aria-labelledby="good">
+  <h2 id="good">How to take a good photo</h2>
+  <ol>
+    <li><strong>Start with the label.</strong> A number on a box, a sticker or the metal gives the exact part.</li>
+    <li>Use good light. Turn a little, so the label does not shine.</li>
+    <li>One part in the photo, and let it fill the picture.</li>
+    <li>Hold still and tap on the part to focus.</li>
+    <li>Other things in the photo? Draw a box around the part before you search.</li>
+  </ol>
+</section>
+<section class="card prose" aria-labelledby="answers">
+  <h2 id="answers">What the answers mean</h2>
+  <dl>
+    <dt>Exact part number</dt><dd>The number on your photo, or the one you typed, is in the catalogue.</dd>
+    <dt>Did you mean this one?</dt><dd>One character is different. Compare it with the number on your part.</dd>
+    <dt>Looks like, or part type</dt><dd>We know what kind of part it is, but not which one fits your car. Send a photo of the label.</dd>
+    <dt>Probably</dt><dd>We think it is this kind of part, but we are not fully sure. Compare your part with the pictures.</dd>
+    <dt>No match</dt><dd>We are not sure, or the shop does not have it. We say this instead of giving you a wrong part.</dd>
+  </dl>
+</section>
+<section class="card prose" aria-labelledby="staff">
+  <h2 id="staff">For the shop staff</h2>
+  <ul>
+    <li><strong>Add or change a part:</strong> open it in the catalogue, then “Change this part”.</li>
+    <li><strong>Many parts at once:</strong> “CSV files” checks your file first and shows every mistake with its line.</li>
+    <li><strong>Better photo answers:</strong> “Shop photos”. Add photos of a kind of part that the search does not know yet. They work at once.</li>
+    <li><strong>To check:</strong> answers that a customer called wrong, or that the system was not sure about.</li>
+  </ul>
+</section>
+<section class="card prose" aria-labelledby="privacy">
+  <h2 id="privacy">Your photos and privacy</h2>
+  <ul>
+    <li>Your photo is used for this one search and then forgotten, unless you tick “The shop may keep my photo”.</li>
+    <li>A photo that is kept has no place or camera data in it, and only the shop staff can see it.</li>
+    <li>We save what was searched and found, to make the answers better. We do not ask for your name.</li>
+    <li>Everything runs on the computer of the shop. No photo is sent to another company.</li>
+  </ul>
+</section>
+<section class="card prose" aria-labelledby="developers">
+  <h2 id="developers">For developers</h2>
+  <p>The same search is open to other programs as a JSON API: <code>POST /api/v1/search/photo</code>, <code>GET /api/v1/search/text?q=PH4967</code>, <code>GET /api/v1/parts</code>.
+    The full description is in <a href="/api/openapi.json">openapi.json</a>.</p>
+</section>
+{% endblock %}

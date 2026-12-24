@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo · Car Part Finder</title>
+<meta name="description" content="Web app of the project Data Analysis and Machine Learning for Car Part Retrieval">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="brand" href="#demo"><img src="icon.svg" alt="" width="34" height="34">Car Part Finder</a>
+    <nav aria-label="Pages" id="tabs">
+      <a href="#demo" aria-current="page">Demo</a>
+      <a href="#test">Test</a>
+      <a href="#results">Results</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <a class="staff" id="staff" hidden>Staff pages</a>
+    <p class="engine" id="engine" data-state="starting" role="status">The AI is starting</p>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="view wrap" id="view-demo" aria-labelledby="title">
+  <h1 id="title">Data Analysis and Machine Learning for Car Part Retrieval</h1>
+  <p class="lead">Give a photo, a label, a number or a few words. You get the right car part, or an honest “No match”.</p>
+
+  <div class="stage">
+    <div class="ask">
+      <form id="text-form" class="text-form" role="search">
+        <label for="q">Part number or name, in English or French</label>
+        <div class="field"><input id="q" name="q" type="search" maxlength="200" autocomplete="off" enterkeyhint="search" required minlength="2"><button type="submit">Search</button></div>
+      </form>
+      <div class="drop" id="drop">
+        <input type="file" id="photo" accept="image/jpeg,image/png,image/webp">
+        <label for="photo"><svg viewBox="0 0 48 48" width="30" height="30" aria-hidden="true"><path d="M6 15h9l3-5h12l3 5h9v24H6z" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linejoin="round"/><circle cx="24" cy="26" r="7.5" fill="none" stroke="currentColor" stroke-width="3.4"/></svg><span><strong>Use your own photo</strong> Choose a file or drop it here</span></label>
+      </div>
+      <h2 class="small-title">Eight demos</h2>
+      <ol class="demos" id="demos"></ol>
+    </div>
+
+    <div class="answer" id="answer" aria-live="polite" aria-busy="false" tabindex="-1"></div>
+  </div>
+</section>
+
+<section class="view wrap" id="view-test" aria-labelledby="test-title" hidden>
+  <h1 id="test-title">Test it live</h1>
+  <p class="lead" id="test-lead">These photos were not used to train the AI. The right part type is known, so every answer is checked.</p>
+
+  <form class="test-form" id="test-form">
+    <fieldset class="pick"><legend>Questions</legend>
+      <label><input type="radio" name="what" value="photos" checked><span>Test photos</span></label>
+      <label><input type="radio" name="what" value="demos"><span>The eight demos</span></label>
+    </fieldset>
+    <label class="choose" for="test-type">Part type<select id="test-type"><option value="">All part types</option></select></label>
+    <label class="choose" for="test-count">Number of photos<select id="test-count"></select></label>
+    <button type="submit" id="test-start">Start the test</button>
+  </form>
+
+  <div class="score" id="score" hidden>
+    <p class="score-now" id="score-now" role="status"></p>
+    <div class="score-bar" id="score-bar" aria-hidden="true"><i class="right"></i><i class="wrong"></i><i class="none"></i></div>
+    <p class="score-text" id="score-text"></p>
+    <p class="score-text" id="score-study"></p>
+  </div>
+  <p class="test-empty" id="test-empty">Choose the questions and press “Start the test”. One photo takes about a second.</p>
+  <ul class="tiles" id="tiles" aria-label="Answers of this test"></ul>
+</section>
+
+<section class="view" id="view-results" aria-labelledby="results-title" hidden>
+  <div class="wrap block">
+    <h1 id="results-title">Fewer wrong answers than before</h1>
+    <p class="lead">We compared our system with an existing image-search pipeline, on the same photos.</p>
+    <ul class="legend"><li><i class="key number"></i>Exact part number</li><li><i class="key right"></i>Right part type</li><li><i class="key wrong"></i>Wrong answer</li><li><i class="key none"></i>No answer</li></ul>
+    <div class="bars" id="bars"></div>
+    <p class="plain-note">On phone photos the existing pipeline is right more often, because it answers every photo. But it is also wrong on most of them, and a customer cannot see which answers are the wrong ones.</p>
+    <div class="scroll"><table class="numbers" id="numbers"></table></div>
+  </div>
+
+  <div class="band"><div class="wrap">
+    <h2>What the data told us</h2>
+    <p class="lead">We used five public data sources: photos of 50 part types, photos of whole cars, a real shop catalogue, real searches and phone photos from real customers.</p>
+
+    <div class="study">
+      <div class="study-text">
+        <h3>One in four test photos was a copy</h3>
+        <p id="copies-text"></p>
+        <p>With copies in the test, a system looks better than it is. All our results are without them.</p>
+      </div>
+      <figure>
+        <figcaption>Test photos by similarity to the nearest training photo</figcaption>
+        <div class="chart" id="copies-chart"></div>
+        <details><summary>Show the numbers</summary><div class="scroll" id="copies-table"></div></details>
+      </figure>
+    </div>
+
+    <div class="study">
+      <div class="study-text">
+        <h3>When should the system stay quiet?</h3>
+        <p>Every answer has a similarity score. We use two limits: from 0.655 the system says “Probably”, from 0.815 it says “Looks like”.</p>
+        <p>Move the limit and see what happens to 100 phone photos.</p>
+        <div class="readout" id="readout" aria-live="polite"></div>
+        <p class="presets" id="presets"></p>
+      </div>
+      <figure>
+        <figcaption>Share of photos for each limit</figcaption>
+        <ul class="legend"><li><i class="key right"></i>Right part type</li><li><i class="key wrong"></i>Wrong part type</li><li><i class="key missing"></i>Answer for a part the shop does not have</li></ul>
+        <div class="chart" id="limit-chart"></div>
+        <div class="slider"><label for="limit" class="hidden">Limit for the similarity</label><input type="range" id="limit" min="0.4" max="0.95" step="0.005"></div>
+        <p class="note">998 phone photos from real customers, the half that we used to choose the limit. Look of the part only, without the label.</p>
+      </figure>
+    </div>
+  </div></div>
+</section>
+
+<section class="view wrap" id="view-how" aria-labelledby="how-title" hidden>
+  <h1 id="how-title">How it works</h1>
+  <p class="lead">Every photo goes through the same four steps. The two branches search side by side.</p>
+  <ol class="workflow">
+    <li><h2>The customer sends a photo</h2><p>A part, its label, or a whole car.</p></li>
+    <li><h2>Find the part</h2><p><strong>YOLOv8</strong> finds the part and cuts it out. When it is not sure, the whole photo stays.</p>
+      <div class="branches">
+        <div><h3>Image branch</h3><p><strong>CLIP</strong> and our trained adapter turn the look into numbers.</p><p><strong>FAISS</strong> finds the most similar of 8,739 photos.</p></div>
+        <div><h3>Text branch</h3><p><strong>PaddleOCR</strong> reads the label. <strong>BGE-M3</strong> turns its words into numbers.</p><p><strong>FAISS</strong> finds the catalogue text with the same meaning.</p></div>
+      </div></li>
+    <li><h2>Combine and rank</h2><p>A part number that was read wins. Then the look, then look and words together. The closest parts come first.</p></li>
+    <li><h2>The answer</h2><p>A part number, a part type with its parts, or “No match”.</p></li>
+  </ol>
+  <p class="plain-note" id="workflow-text"></p>
+
+  <h2 class="where">Where it runs</h2>
+  <p class="lead">Everything runs on one laptop, without internet and without a graphics card.</p>
+  <ol class="flow">
+    <li><h3>Browser</h3><p>Shows this page. It sends the photo or the words.</p></li>
+    <li><h3>Node.js website</h3><p>Gives the pages, runs the demos and the test, and passes each question to the AI.</p></li>
+    <li><h3>Python AI engine</h3><p>Runs YOLOv8, CLIP, PaddleOCR, BGE-M3 and FAISS.</p></li>
+    <li><h3>Database</h3><p>1,892 real parts of 436 brands, with number, name and price.</p></li>
+  </ol>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div><h2>Group 7</h2><p>Tith Annchhengly, Ty Kimhong, Thypheap Sachakponleupragna, Leang Serminh</p></div>
+    <div><h2>Lecturer</h2><p>Mr. Chap Chanpiseth</p></div>
+    <div><h2>Project Practicum</h2><p>Bachelor of Engineering in Data Science and Engineering, Royal University of Phnom Penh, December 2026</p></div>
+    <p class="fine">Catalogue: public Amazon.com listings (Amazon Reviews 2023), for study only. Nothing is for sale here. Your own photo is used for one search and is not saved.</p>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+{% from "_parts.html" import part_card %}
+{% set s = search %}
+{% set by_number = "part number" in s.route %}
+{% set by_words = s.route == "label words + image" %}
+{% set probably = by_words or s.route == "image, not sure" %}
+{% block title %}{{ "No match" if s.status != "MATCH" else s.type_name }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="/">New search</a>{% if s.kind == "text" %} · You typed: <strong>{{ s.query_text }}</strong>{% endif %}</p>
+
+<section class="answer {{ 'none' if s.status != 'MATCH' else 'maybe' if s.route.startswith('close') or probably or s.needs_check else 'yes' }}" aria-labelledby="answer-title">
+  {% if s.status != "MATCH" %}
+    <p class="tag">No match</p>
+    <h1 id="answer-title">We are not sure, so we do not guess</h1>
+    <p>{% if s.kind == "photo" %}No part in the catalogue looks enough like this photo.{% else %}We did not find this in the catalogue.{% endif %} You can:</p>
+    <ul>
+      {% for t in tips %}<li class="tip">{{ t[:1] | upper }}{{ t[1:] }}</li>
+      {% endfor %}
+      {% if s.kind == "photo" %}
+      <li>take the photo again: good light, one part, the part fills the picture</li>
+      <li>take a photo of the label or the number stamped on the part</li>
+      <li>type the part number or the name of the part</li>
+      {% else %}
+      <li>type the part number, exactly as it is printed</li>
+      <li>use the plain name of the part, for example “brake pads”</li>
+      <li>send a photo of the part or its label</li>
+      {% endif %}
+    </ul>
+    <p class="row"><a class="main-button" href="/">Try again</a> <a class="secondary" href="/parts{% if s.query_text %}?q={{ s.query_text | urlencode }}{% endif %}">Look in the catalogue</a></p>
+  {% elif s.route.startswith("close") %}
+    <p class="tag">Did you mean this one?</p>
+    <h1 id="answer-title">{{ parts[0].part_number if parts else s.type_name }}</h1>
+    <p>No part has exactly {{ "this number" if s.kind == "text" else "the number we read" }}. This one differs by one character. Please compare it with the number on your part.</p>
+  {% elif by_number %}
+    <p class="tag">Exact part number</p>
+    <h1 id="answer-title">{{ parts[0].part_number if parts else s.type_name }}</h1>
+    <p>{{ "We read this number on your photo" if s.kind == "photo" else "This number is in the catalogue" }}. It is {{ "an" if s.type_name[0] in "AEIOU" else "a" }} {{ s.type_name | lower }}.</p>
+  {% else %}
+    <p class="tag">{{ "Probably" if probably else "Looks like" if s.kind == "photo" else "Part type" }}</p>
+    <h1 id="answer-title">{{ s.type_name }}</h1>
+    <p>{% if probably %}<strong>Please compare your part with the pictures below.</strong> We are not fully sure. {% endif %}This is the type of part. To get the exact part for your car, {{ "send a photo of the label" if s.kind == "photo" else "type the number printed on the old part, or send a photo of its label" }}.</p>
+  {% endif %}
+  {% if s.needs_check %}<p class="note"><strong>Please check:</strong> the label and the photo do not fully agree. The shop staff will also look at this.</p>{% endif %}
+</section>
+
+{% if hints %}
+<section aria-labelledby="hint-title">
+  <h2 id="hint-title">Numbers that look similar</h2>
+  <p class="hint">These are other parts. Compare every character before you order.</p>
+  <ul class="cards">{% for p in hints %}{{ part_card(p) }}{% endfor %}</ul>
+</section>
+{% endif %}
+
+{% if parts %}
+<section aria-labelledby="parts-title">
+  <h2 id="parts-title">{{ "This part" if by_number and parts | length == 1 else "This part, and others of the same type" if by_number else s.type_name ~ (": the closest ones first" if s.kind == "photo" else ": the most popular ones") }}</h2>
+  <ul class="cards">{% for p in parts %}{{ part_card(p) }}{% endfor %}</ul>
+  {% if s.type_code %}<p><a href="/parts?type={{ s.type_code | urlencode }}">See all parts of this type</a></p>{% endif %}
+</section>
+{% endif %}
+
+<div class="two">
+  <section class="card" aria-labelledby="why-title">
+    <h2 id="why-title">Why this answer?</h2>
+    {% if s.kind == "photo" %}
+    <div class="my-photo" id="my-photo" data-search="{{ s.search_id }}"{% if found_part and found_part.is_used %} data-box="{{ found_part.x }},{{ found_part.y }},{{ found_part.width }},{{ found_part.height }}"{% endif %} hidden><img alt="Your photo"></div>
+    <h3>1. The part in the photo</h3>
+    {% if found_part and found_part.is_used %}
+    <p id="found">We found this in your photo: <strong>{{ found_part.display_name }}</strong> ({{ "%.0f" | format(100 * found_part.confidence) }}% sure), and searched only that part. Do you need another part of the photo? <a href="/">Search again</a> and draw a box around it.</p>
+    {% else %}
+    <p id="found">We searched with the whole photo{{ "" if found_part else ", or with the box if you drew one" }}.</p>
+    {% endif %}
+    <h3>2. The label</h3>
+    {% if label_lines %}
+    <p>We read: {% for l in label_lines[:12] %}<span class="read">{{ l.text }}</span> {% endfor %}{% if label_lines | length > 12 %}and {{ label_lines | length - 12 }} more{% endif %}</p>
+    <p>{{ "A number of the catalogue is in it." if by_number else "No number of the catalogue is in it." }}{% if s.label_type and not by_number %} The words are closest to: <strong>{{ s.label_type_name }}</strong> (similarity {{ "%.3f" | format(s.label_score) }}).{% endif %}{% if by_words %} The words mean the same kind of part as the look of your photo, so together they are enough.{% endif %}</p>
+    {% else %}<p>No text was read on this photo.</p>{% endif %}
+    <h3>3. The look of the part</h3>
+    <table class="bars">
+      <caption class="visually-hidden">Most similar part types. A photo needs {{ "%.3f" | format(s.threshold) }} to be accepted.</caption>
+      <thead class="visually-hidden"><tr><th>Part type</th><th>Similarity</th><th>Value</th></tr></thead>
+      <tbody>
+      {% for c in candidates %}
+      <tr><th scope="row">{{ c.display_name }}</th>
+        <td><svg viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><rect width="100" height="10" class="track"/><rect width="{{ [100 * c.score, 0] | max | round(1) }}" height="10" class="{{ 'fill' if c.score >= s.threshold else 'fill low' }}"/><line x1="{{ 100 * s.threshold }}" x2="{{ 100 * s.threshold }}" y1="0" y2="10" class="limit"/></svg></td>
+        <td class="num">{{ "%.3f" | format(c.score) }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="hint">The line shows the limit: a photo needs {{ "%.3f" | format(s.threshold) }} or more.</p>
+    {% elif s.route == "part name" %}<p>Your text is a known name of this part type.</p>
+    {% elif by_number %}<p>We compared your text with every part number. Spaces and dashes do not matter, and O and 0 count as the same.</p>
+    {% else %}<p>No part number and no part name fits your text, so we compared its meaning with every part.
+      The best one reached {{ "%.3f" | format(s.score or 0) }}; the limit is {{ "%.3f" | format(s.threshold or 0) }}.</p>{% endif %}
+    <details><summary>Technical details</summary>
+      <dl><dt>Decision</dt><dd>{{ s.message }}</dd><dt>Route</dt><dd>{{ s.route }}</dd><dt>Model</dt><dd>{{ s.model_version }}</dd><dt>Time</dt><dd>{{ "%.1f" | format(s.duration_ms / 1000) }} s</dd><dt>Search id</dt><dd>{{ s.search_id }}</dd></dl>
+    </details>
+  </section>
+
+  <section class="card" id="feedback" aria-labelledby="feedback-title">
+    <h2 id="feedback-title">Was this right?</h2>
+    {% if thanks or s.is_right is not none %}
+      <p class="thanks" role="status">Thank you. {{ "Good to know that it was right." if s.is_right else "The shop staff will look at it." }}</p>
+    {% endif %}
+    <form action="/search/{{ s.search_id }}/feedback" method="post">
+      <label for="comment">What part is it really? (optional)</label>
+      <input id="comment" name="comment" maxlength="500" value="{{ s.comment or '' }}">
+      <p class="row"><button class="secondary" name="right" value="true">Yes, right</button>
+        <button class="secondary" name="right" value="false">No, wrong</button></p>
+    </form>
+  </section>
+</div>
+{% endblock %}

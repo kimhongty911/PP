@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}{{ title }}{% endblock %}
+{% block main %}
+<section class="answer none" role="alert">
+  <p class="tag">Error {{ status }}</p>
+  <h1>{{ title }}</h1>
+  <p>{{ reason or text }}</p>
+  <p class="row">
+    {% if status == 401 %}<a class="main-button" href="/login?next={{ request.url.path | urlencode }}">Sign in</a>
+    {% elif status in (403, 413, 429, 503) %}<a class="main-button" href="{{ request.url.path if request.method == 'GET' else '/' }}">Try again</a>{% endif %}
+    <a class="secondary" href="/">Find a part</a> <a class="secondary" href="/help">Help</a></p>
+</section>
+{% endblock %}

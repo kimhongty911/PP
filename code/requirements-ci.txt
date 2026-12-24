@@ -1,0 +1,18 @@
+# Small set for the automatic checks on GitHub (.github/workflows/ci.yml): the web app with stand-in models.
+# The big AI libraries and the model files are not needed there; the tests that need them are skipped.
+fastapi==0.168.4
+uvicorn==0.58.0
+jinja2==3.1.6
+python-multipart==0.0.37
+httpx==0.29.0
+numpy==2.3.5
+faiss-cpu==1.16.0
+pandas==3.1.2
+pillow==13.0.0
+pyyaml==6.0.2
+pytest==9.2.0
+pytest-cov==7.1.0
+pytest-xdist==3.9.0
+playwright==1.66.1
+ruff==0.17.8
+radon==6.0.1

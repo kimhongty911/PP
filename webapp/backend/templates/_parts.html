@@ -1,0 +1,25 @@
+{# Small pieces used on several pages. #}
+{% macro part_card(p, heading="h3") %}
+<li class="card part-card">
+  <a href="/parts/{{ p.part_id }}">
+    <img src="/parts/{{ p.part_id }}/photo" alt="" width="120" height="120" loading="lazy">
+    <div>
+      <{{ heading }} class="part-number">{{ p.part_number }}</{{ heading }}>
+      <p class="part-name">{{ p.name | truncate(90, True) }}</p>
+      <p class="part-facts">
+        {% if p.price_usd is not none %}<strong>{{ p.price_usd | money }}</strong>{% endif %}
+        {% if p.brand %}<span>{{ p.brand }}</span>{% endif %}
+        {% set level, words = p.stock_quantity | stock %}<span class="stock {{ level }}">{{ words }}</span>
+        {% if not p.is_active %}<span class="stock none">Hidden</span>{% endif %}
+      </p>
+    </div>
+  </a>
+</li>
+{% endmacro %}
+
+{% macro csrf(user) %}<input type="hidden" name="csrf" value="{{ user.csrf_token }}">{% endmacro %}
+
+{% macro type_options(types, chosen="") %}
+{% for t in types %}<option value="{{ t.code }}"{% if t.code == chosen %} selected{% endif %}>{{ t.display_name }}</option>
+{% endfor %}
+{% endmacro %}

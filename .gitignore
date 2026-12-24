@@ -9,9 +9,13 @@ datasets/
 *.pt
 *.index
 
-# Your own test photos: only the README is shared
-demo_images/*
-!demo_images/README.txt
+# Demo photos and your own photos: only the README is shared
+demo/*
+!demo/README.md
+
+# Report and slides are shared by Drive, not on GitHub
+report/
+slides/
 
 # Python and editor files
 __pycache__/
@@ -19,3 +23,14 @@ __pycache__/
 .pytest_cache/
 .venv/
 .vscode/
+
+# packages of the web app (npm install makes them again)
+node_modules/
+
+# web app: databases, backups, uploaded photos, builds and logs
+webapp/var/
+.coverage
+
+# Amazon listings and searches: used for our tests only, not shared (docs/REAL_DATA.md); step 19 makes them again
+data/catalogue/real_shop_catalogue.csv
+data/catalogue/real_queries.csv

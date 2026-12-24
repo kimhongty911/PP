@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "_parts.html" import csrf %}
+{% block title %}CSV files{% endblock %}
+{% block main %}
+<h1>Many parts at once: CSV files</h1>
+{% if done %}<p class="alert good" role="status">{{ "{:,}".format(done) }} parts are saved. Customers can find them now.</p>{% endif %}
+{% if error %}<p class="alert critical" role="alert">{{ error }}</p>{% endif %}
+{% if checked %}
+<section class="card" aria-labelledby="check-title">
+  <h2 id="check-title">Your file was checked. Nothing is saved yet.</h2>
+  <dl class="tiles">
+    <div class="tile"><dt>New parts</dt><dd>{{ "{:,}".format(checked.n_new) }}</dd></div>
+    <div class="tile"><dt>Known parts to update</dt><dd>{{ "{:,}".format(checked.n_changed) }}</dd></div>
+    <div class="tile"><dt>Lines with a mistake</dt><dd>{{ "{:,}".format(checked.problems | length) }}</dd></div>
+  </dl>
+  {% if checked.problems %}
+  <div class="scroll" tabindex="0" role="region" aria-label="Lines with a mistake"><table class="list"><thead><tr><th class="num">Line</th><th>What is wrong</th></tr></thead><tbody>
+    {% for line, reason in checked.problems[:100] %}<tr><td class="num">{{ line }}</td><td>{{ reason }}</td></tr>{% endfor %}</tbody></table></div>
+  {% if checked.problems | length > 100 %}<p class="hint">These are the first 100.</p>{% endif %}
+  {% endif %}
+  {% if ticket %}
+  <form method="post" action="/staff/import/save" data-working="Saving…">{{ csrf(user) }}<input type="hidden" name="ticket" value="{{ ticket }}">
+    <p class="row"><button class="main-button" type="submit">Save {{ "{:,}".format(checked.rows | length) }} good line{{ "" if checked.rows | length == 1 else "s" }}</button> <a class="secondary" href="/staff/import">Do not save</a></p>
+    {% if checked.problems %}<p class="hint">Lines with a mistake are left out. You can correct them and send the file again.</p>{% endif %}
+  </form>
+  {% else %}<p>There is no good line in this file, so there is nothing to save.</p>{% endif %}
+</section>
+{% endif %}
+<div class="two">
+  <section class="card" aria-labelledby="in-title">
+    <h2 id="in-title">Bring a file in</h2>
+    <form method="post" action="/staff/import/check" enctype="multipart/form-data" data-working="Checking…">
+      {{ csrf(user) }}
+      <label for="file">CSV file (UTF-8)</label>
+      <input type="file" id="file" name="file" accept=".csv,text/csv" required>
+      <button class="main-button" type="submit">Check the file</button>
+    </form>
+    <p class="hint">A part number that is already here is updated. A new number is added. Nothing is deleted.</p>
+  </section>
+  <section class="card" aria-labelledby="out-title">
+    <h2 id="out-title">Take the catalogue out</h2>
+    <p>For Excel, or as a start for your own file.</p>
+    <p><a class="secondary" href="/staff/catalogue.csv" download>Download catalogue.csv</a></p>
+    <h3>Columns</h3>
+    <p>Needed: <code>part_number</code>, <code>category</code> (the part type), <code>name</code>.</p>
+    <p>Optional: <code>brand</code>, <code>fits</code>, <code>price_usd</code>, <code>stock_quantity</code>, <code>description</code>.</p>
+  </section>
+</div>
+{% endblock %}

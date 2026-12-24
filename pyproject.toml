@@ -1,0 +1,49 @@
+[project]
+name = "car-part-finder"
+description = "Find a car part from a photo, its label, a part number or a name"
+requires-python = ">=3.12"
+dynamic = ["version"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["code", "webapp"]
+addopts = "-ra --strict-markers"
+markers = [
+  "req(*ids): the requirements this test checks (docs/REQUIREMENTS.md)",
+  "browser: opens the pages in a real Chrome (needs Google Chrome)",
+  "models: loads the real AI models (needs the model files; about 2 minutes)",
+]
+filterwarnings = ["ignore::DeprecationWarning:faiss.*", "ignore:builtin type .* has no __module__ attribute:DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["backend", "car_part_retrieval.hybrid_decision", "car_part_retrieval.part_names", "car_part_retrieval.photo_tips", "car_part_retrieval.typed_search"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+skip_covered = true
+exclude_also = ["if __name__ == .__main__.:", "def .*\\.\\.\\.$", ": \\.\\.\\.$"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["code", "webapp"]
+extend-exclude = ["code/scripts", "outputs", "webapp/var"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "S", "C90", "SIM", "RET", "PTH"]
+# B008: FastAPI's Depends()/Form() defaults. S101: assert is how pytest works. E402: old test files set sys.path first.
+ignore = ["B008"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
+
+[tool.ruff.lint.per-file-ignores]
+# frozen word rules: one rule per line is easier to check than wrapped lines
+"code/car_part_retrieval/part_types.py" = ["E501"]
+# our own column lists and table names are put into the SQL text; what people type always goes in as a ? value
+"webapp/backend/repositories/*" = ["S608"]
+# command-line helpers: they start our own worker processes and print step by step
+"code/car_part_retrieval/label_reader.py" = ["S603", "C901"]
+"code/find_car_part.py" = ["C901"]
+"tests/*" = ["S", "E402", "E501", "E702", "C901", "PTH", "B", "SIM", "UP", "I"]

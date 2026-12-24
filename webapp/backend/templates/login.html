@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Sign in{% endblock %}
+{% block main %}
+<section class="card narrow" aria-labelledby="login-title">
+  <h1 id="login-title">Sign in</h1>
+  <p>For the shop staff. Customers do not need an account.</p>
+  {% if error %}<p class="alert critical" role="alert" id="login-error">{{ error }}</p>{% endif %}
+  <form action="/login" method="post">
+    <input type="hidden" name="next" value="{{ next }}">
+    <label for="username">User name</label>
+    <input id="username" name="username" value="{{ username }}" autocomplete="username" required maxlength="60"{% if error %} aria-describedby="login-error"{% endif %}>
+    <label for="password">Password</label>
+    <input id="password" name="password" type="password" autocomplete="current-password" required maxlength="200">
+    <button class="main-button" type="submit">Sign in</button>
+  </form>
+  <p class="hint">Forgot the password? An admin can give you a new one under “System”.</p>
+</section>
+{% endblock %}

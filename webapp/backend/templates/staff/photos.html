@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% from "_parts.html" import csrf, type_options %}
+{% block title %}Shop photos{% endblock %}
+{% block main %}
+<h1>Shop photos</h1>
+<p>Add photos of a kind of part that the search does not know yet, or that it often misses. They work at once: no training is needed. A photo of yours decides only when the customer's photo is very similar to it.</p>
+{% if added %}<p class="alert good" role="status">{{ added }} photo{{ "" if added == 1 else "s" }} added. The photo search uses {{ "it" if added == 1 else "them" }} now.</p>{% endif %}
+{% if problems %}<div class="alert warning" role="alert"><p>Not added:</p><ul>{% for p in problems %}<li>{{ p }}</li>{% endfor %}</ul></div>{% endif %}
+<form class="card form" method="post" action="/staff/photos" enctype="multipart/form-data" data-working="Adding the photos…">
+  {{ csrf(user) }}
+  <label for="category">What part type is on the photos?</label>
+  <select id="category" name="category" required><option value="">Choose…</option>{{ type_options(types) }}</select>
+  <label for="photos">Photos of this part type (up to 30)</label>
+  <input type="file" id="photos" name="photos" accept="image/jpeg,image/png,image/webp" multiple required aria-describedby="photos-hint">
+  <p class="hint" id="photos-hint">Some photos, each from another side and in other light, with one part in each photo.</p>
+  <button class="main-button" type="submit">Add the photos</button>
+</form>
+{% if photos %}
+<section aria-labelledby="last-title"><h2 id="last-title">Last added</h2>
+<ul class="photo-grid">
+  {% for p in photos %}<li class="card">
+    <img src="/staff/photos/{{ p.photo_id }}/file" alt="{{ p.display_name }}" width="160" height="160" loading="lazy">
+    <p><strong>{{ p.display_name }}</strong></p><p class="hint">{{ p.added_at | day }}, {{ p.username or "a former user" }}</p>
+    <form method="post" action="/staff/photos/{{ p.photo_id }}/remove" data-confirm="Remove this photo from the search?">{{ csrf(user) }}<button class="secondary" type="submit">Remove<span class="visually-hidden"> photo {{ p.photo_id }}</span></button></form>
+  </li>{% endfor %}
+</ul></section>
+{% endif %}
+{% endblock %}

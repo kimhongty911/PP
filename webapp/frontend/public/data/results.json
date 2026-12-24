@@ -1,0 +1,949 @@
+{
+ "limits": {
+  "lower": 0.655,
+  "strict": 0.815
+ },
+ "near_copies": {
+  "line": 0.9494,
+  "photos": 250,
+  "copies": 65,
+  "bins": [
+   {
+    "from": 0.7994,
+    "to": 0.8119,
+    "photos": 5,
+    "copy": false
+   },
+   {
+    "from": 0.8119,
+    "to": 0.8244,
+    "photos": 1,
+    "copy": false
+   },
+   {
+    "from": 0.8244,
+    "to": 0.8369,
+    "photos": 3,
+    "copy": false
+   },
+   {
+    "from": 0.8369,
+    "to": 0.8494,
+    "photos": 5,
+    "copy": false
+   },
+   {
+    "from": 0.8494,
+    "to": 0.8619,
+    "photos": 9,
+    "copy": false
+   },
+   {
+    "from": 0.8619,
+    "to": 0.8744,
+    "photos": 12,
+    "copy": false
+   },
+   {
+    "from": 0.8744,
+    "to": 0.8869,
+    "photos": 19,
+    "copy": false
+   },
+   {
+    "from": 0.8869,
+    "to": 0.8994,
+    "photos": 14,
+    "copy": false
+   },
+   {
+    "from": 0.8994,
+    "to": 0.9119,
+    "photos": 18,
+    "copy": false
+   },
+   {
+    "from": 0.9119,
+    "to": 0.9244,
+    "photos": 27,
+    "copy": false
+   },
+   {
+    "from": 0.9244,
+    "to": 0.9369,
+    "photos": 34,
+    "copy": false
+   },
+   {
+    "from": 0.9369,
+    "to": 0.9494,
+    "photos": 38,
+    "copy": false
+   },
+   {
+    "from": 0.9494,
+    "to": 0.962,
+    "photos": 36,
+    "copy": true
+   },
+   {
+    "from": 0.962,
+    "to": 0.9746,
+    "photos": 18,
+    "copy": true
+   },
+   {
+    "from": 0.9746,
+    "to": 0.9872,
+    "photos": 11,
+    "copy": true
+   },
+   {
+    "from": 0.9872,
+    "to": 1.0,
+    "photos": 0,
+    "copy": true
+   }
+  ]
+ },
+ "limit_curve": [
+  {
+   "limit": 0.4,
+   "right": 48.6,
+   "wrong": 41.9,
+   "none": 9.5,
+   "false_answers": 86.0
+  },
+  {
+   "limit": 0.405,
+   "right": 48.4,
+   "wrong": 41.2,
+   "none": 10.3,
+   "false_answers": 85.4
+  },
+  {
+   "limit": 0.41,
+   "right": 48.3,
+   "wrong": 40.4,
+   "none": 11.3,
+   "false_answers": 84.3
+  },
+  {
+   "limit": 0.415,
+   "right": 48.2,
+   "wrong": 39.6,
+   "none": 12.2,
+   "false_answers": 82.9
+  },
+  {
+   "limit": 0.42,
+   "right": 48.1,
+   "wrong": 38.7,
+   "none": 13.2,
+   "false_answers": 80.8
+  },
+  {
+   "limit": 0.425,
+   "right": 47.9,
+   "wrong": 38.0,
+   "none": 14.2,
+   "false_answers": 78.9
+  },
+  {
+   "limit": 0.43,
+   "right": 47.7,
+   "wrong": 36.9,
+   "none": 15.4,
+   "false_answers": 77.1
+  },
+  {
+   "limit": 0.435,
+   "right": 47.6,
+   "wrong": 35.9,
+   "none": 16.5,
+   "false_answers": 75.2
+  },
+  {
+   "limit": 0.44,
+   "right": 47.4,
+   "wrong": 34.9,
+   "none": 17.7,
+   "false_answers": 73.0
+  },
+  {
+   "limit": 0.445,
+   "right": 47.1,
+   "wrong": 33.8,
+   "none": 19.0,
+   "false_answers": 70.6
+  },
+  {
+   "limit": 0.45,
+   "right": 46.9,
+   "wrong": 32.8,
+   "none": 20.3,
+   "false_answers": 69.0
+  },
+  {
+   "limit": 0.455,
+   "right": 46.7,
+   "wrong": 31.8,
+   "none": 21.5,
+   "false_answers": 67.3
+  },
+  {
+   "limit": 0.46,
+   "right": 46.4,
+   "wrong": 30.9,
+   "none": 22.7,
+   "false_answers": 64.0
+  },
+  {
+   "limit": 0.465,
+   "right": 46.3,
+   "wrong": 29.9,
+   "none": 23.9,
+   "false_answers": 61.6
+  },
+  {
+   "limit": 0.47,
+   "right": 46.0,
+   "wrong": 28.6,
+   "none": 25.4,
+   "false_answers": 59.2
+  },
+  {
+   "limit": 0.475,
+   "right": 45.7,
+   "wrong": 27.8,
+   "none": 26.5,
+   "false_answers": 56.6
+  },
+  {
+   "limit": 0.48,
+   "right": 45.5,
+   "wrong": 26.7,
+   "none": 27.8,
+   "false_answers": 54.5
+  },
+  {
+   "limit": 0.485,
+   "right": 45.3,
+   "wrong": 25.5,
+   "none": 29.2,
+   "false_answers": 52.7
+  },
+  {
+   "limit": 0.49,
+   "right": 45.0,
+   "wrong": 24.3,
+   "none": 30.7,
+   "false_answers": 51.0
+  },
+  {
+   "limit": 0.495,
+   "right": 44.7,
+   "wrong": 23.4,
+   "none": 31.8,
+   "false_answers": 48.6
+  },
+  {
+   "limit": 0.5,
+   "right": 44.4,
+   "wrong": 22.5,
+   "none": 33.1,
+   "false_answers": 47.0
+  },
+  {
+   "limit": 0.505,
+   "right": 44.2,
+   "wrong": 21.6,
+   "none": 34.3,
+   "false_answers": 45.5
+  },
+  {
+   "limit": 0.51,
+   "right": 43.9,
+   "wrong": 20.8,
+   "none": 35.3,
+   "false_answers": 43.8
+  },
+  {
+   "limit": 0.515,
+   "right": 43.5,
+   "wrong": 19.7,
+   "none": 36.8,
+   "false_answers": 42.7
+  },
+  {
+   "limit": 0.52,
+   "right": 43.0,
+   "wrong": 18.9,
+   "none": 38.1,
+   "false_answers": 40.9
+  },
+  {
+   "limit": 0.525,
+   "right": 42.6,
+   "wrong": 18.2,
+   "none": 39.2,
+   "false_answers": 38.9
+  },
+  {
+   "limit": 0.53,
+   "right": 42.2,
+   "wrong": 17.5,
+   "none": 40.3,
+   "false_answers": 36.8
+  },
+  {
+   "limit": 0.535,
+   "right": 41.8,
+   "wrong": 16.7,
+   "none": 41.5,
+   "false_answers": 34.9
+  },
+  {
+   "limit": 0.54,
+   "right": 41.4,
+   "wrong": 15.8,
+   "none": 42.8,
+   "false_answers": 33.1
+  },
+  {
+   "limit": 0.545,
+   "right": 40.9,
+   "wrong": 15.1,
+   "none": 44.0,
+   "false_answers": 31.3
+  },
+  {
+   "limit": 0.55,
+   "right": 40.4,
+   "wrong": 14.4,
+   "none": 45.2,
+   "false_answers": 29.8
+  },
+  {
+   "limit": 0.555,
+   "right": 40.1,
+   "wrong": 13.7,
+   "none": 46.2,
+   "false_answers": 28.2
+  },
+  {
+   "limit": 0.56,
+   "right": 39.6,
+   "wrong": 13.0,
+   "none": 47.4,
+   "false_answers": 26.8
+  },
+  {
+   "limit": 0.565,
+   "right": 39.1,
+   "wrong": 12.4,
+   "none": 48.5,
+   "false_answers": 24.7
+  },
+  {
+   "limit": 0.57,
+   "right": 38.6,
+   "wrong": 11.7,
+   "none": 49.7,
+   "false_answers": 23.6
+  },
+  {
+   "limit": 0.575,
+   "right": 38.1,
+   "wrong": 11.1,
+   "none": 50.8,
+   "false_answers": 23.1
+  },
+  {
+   "limit": 0.58,
+   "right": 37.6,
+   "wrong": 10.5,
+   "none": 51.9,
+   "false_answers": 21.8
+  },
+  {
+   "limit": 0.585,
+   "right": 37.1,
+   "wrong": 10.0,
+   "none": 52.9,
+   "false_answers": 20.6
+  },
+  {
+   "limit": 0.59,
+   "right": 36.6,
+   "wrong": 9.6,
+   "none": 53.8,
+   "false_answers": 19.3
+  },
+  {
+   "limit": 0.595,
+   "right": 36.2,
+   "wrong": 9.2,
+   "none": 54.7,
+   "false_answers": 18.4
+  },
+  {
+   "limit": 0.6,
+   "right": 35.7,
+   "wrong": 8.8,
+   "none": 55.5,
+   "false_answers": 17.1
+  },
+  {
+   "limit": 0.605,
+   "right": 35.2,
+   "wrong": 8.3,
+   "none": 56.5,
+   "false_answers": 16.4
+  },
+  {
+   "limit": 0.61,
+   "right": 34.7,
+   "wrong": 7.8,
+   "none": 57.5,
+   "false_answers": 15.3
+  },
+  {
+   "limit": 0.615,
+   "right": 34.1,
+   "wrong": 7.4,
+   "none": 58.6,
+   "false_answers": 14.8
+  },
+  {
+   "limit": 0.62,
+   "right": 33.5,
+   "wrong": 7.0,
+   "none": 59.5,
+   "false_answers": 14.0
+  },
+  {
+   "limit": 0.625,
+   "right": 33.1,
+   "wrong": 6.7,
+   "none": 60.2,
+   "false_answers": 13.7
+  },
+  {
+   "limit": 0.63,
+   "right": 32.6,
+   "wrong": 6.2,
+   "none": 61.1,
+   "false_answers": 12.9
+  },
+  {
+   "limit": 0.635,
+   "right": 32.1,
+   "wrong": 5.8,
+   "none": 62.1,
+   "false_answers": 12.1
+  },
+  {
+   "limit": 0.64,
+   "right": 31.5,
+   "wrong": 5.6,
+   "none": 62.9,
+   "false_answers": 11.3
+  },
+  {
+   "limit": 0.645,
+   "right": 31.1,
+   "wrong": 5.3,
+   "none": 63.7,
+   "false_answers": 10.6
+  },
+  {
+   "limit": 0.65,
+   "right": 30.7,
+   "wrong": 5.0,
+   "none": 64.3,
+   "false_answers": 10.3
+  },
+  {
+   "limit": 0.655,
+   "right": 30.3,
+   "wrong": 4.7,
+   "none": 65.0,
+   "false_answers": 9.8
+  },
+  {
+   "limit": 0.66,
+   "right": 29.6,
+   "wrong": 4.5,
+   "none": 65.9,
+   "false_answers": 9.4
+  },
+  {
+   "limit": 0.665,
+   "right": 28.9,
+   "wrong": 4.2,
+   "none": 66.9,
+   "false_answers": 8.7
+  },
+  {
+   "limit": 0.67,
+   "right": 28.5,
+   "wrong": 4.0,
+   "none": 67.5,
+   "false_answers": 8.0
+  },
+  {
+   "limit": 0.675,
+   "right": 28.0,
+   "wrong": 3.8,
+   "none": 68.2,
+   "false_answers": 7.4
+  },
+  {
+   "limit": 0.68,
+   "right": 27.4,
+   "wrong": 3.7,
+   "none": 69.0,
+   "false_answers": 7.2
+  },
+  {
+   "limit": 0.685,
+   "right": 26.8,
+   "wrong": 3.4,
+   "none": 69.8,
+   "false_answers": 7.1
+  },
+  {
+   "limit": 0.69,
+   "right": 26.3,
+   "wrong": 3.2,
+   "none": 70.5,
+   "false_answers": 6.6
+  },
+  {
+   "limit": 0.695,
+   "right": 25.7,
+   "wrong": 3.0,
+   "none": 71.3,
+   "false_answers": 6.0
+  },
+  {
+   "limit": 0.7,
+   "right": 25.2,
+   "wrong": 2.9,
+   "none": 71.9,
+   "false_answers": 5.7
+  },
+  {
+   "limit": 0.705,
+   "right": 24.5,
+   "wrong": 2.8,
+   "none": 72.7,
+   "false_answers": 5.1
+  },
+  {
+   "limit": 0.71,
+   "right": 23.8,
+   "wrong": 2.6,
+   "none": 73.5,
+   "false_answers": 4.8
+  },
+  {
+   "limit": 0.715,
+   "right": 23.3,
+   "wrong": 2.5,
+   "none": 74.2,
+   "false_answers": 4.2
+  },
+  {
+   "limit": 0.72,
+   "right": 22.6,
+   "wrong": 2.3,
+   "none": 75.2,
+   "false_answers": 4.0
+  },
+  {
+   "limit": 0.725,
+   "right": 22.0,
+   "wrong": 2.1,
+   "none": 75.8,
+   "false_answers": 3.9
+  },
+  {
+   "limit": 0.73,
+   "right": 21.3,
+   "wrong": 2.1,
+   "none": 76.7,
+   "false_answers": 3.7
+  },
+  {
+   "limit": 0.735,
+   "right": 20.7,
+   "wrong": 1.9,
+   "none": 77.4,
+   "false_answers": 3.6
+  },
+  {
+   "limit": 0.74,
+   "right": 20.3,
+   "wrong": 1.8,
+   "none": 77.9,
+   "false_answers": 3.4
+  },
+  {
+   "limit": 0.745,
+   "right": 19.7,
+   "wrong": 1.6,
+   "none": 78.7,
+   "false_answers": 3.2
+  },
+  {
+   "limit": 0.75,
+   "right": 19.1,
+   "wrong": 1.5,
+   "none": 79.4,
+   "false_answers": 2.9
+  },
+  {
+   "limit": 0.755,
+   "right": 18.4,
+   "wrong": 1.4,
+   "none": 80.2,
+   "false_answers": 2.8
+  },
+  {
+   "limit": 0.76,
+   "right": 17.7,
+   "wrong": 1.2,
+   "none": 81.1,
+   "false_answers": 2.8
+  },
+  {
+   "limit": 0.765,
+   "right": 17.1,
+   "wrong": 1.1,
+   "none": 81.8,
+   "false_answers": 2.7
+  },
+  {
+   "limit": 0.77,
+   "right": 16.3,
+   "wrong": 1.0,
+   "none": 82.7,
+   "false_answers": 2.2
+  },
+  {
+   "limit": 0.775,
+   "right": 15.6,
+   "wrong": 0.8,
+   "none": 83.5,
+   "false_answers": 1.9
+  },
+  {
+   "limit": 0.78,
+   "right": 15.0,
+   "wrong": 0.8,
+   "none": 84.2,
+   "false_answers": 1.8
+  },
+  {
+   "limit": 0.785,
+   "right": 14.3,
+   "wrong": 0.7,
+   "none": 85.0,
+   "false_answers": 1.8
+  },
+  {
+   "limit": 0.79,
+   "right": 13.6,
+   "wrong": 0.6,
+   "none": 85.8,
+   "false_answers": 1.8
+  },
+  {
+   "limit": 0.795,
+   "right": 12.9,
+   "wrong": 0.5,
+   "none": 86.6,
+   "false_answers": 1.5
+  },
+  {
+   "limit": 0.8,
+   "right": 12.3,
+   "wrong": 0.5,
+   "none": 87.2,
+   "false_answers": 1.4
+  },
+  {
+   "limit": 0.805,
+   "right": 11.6,
+   "wrong": 0.5,
+   "none": 87.9,
+   "false_answers": 1.2
+  },
+  {
+   "limit": 0.81,
+   "right": 11.0,
+   "wrong": 0.4,
+   "none": 88.6,
+   "false_answers": 1.2
+  },
+  {
+   "limit": 0.815,
+   "right": 10.2,
+   "wrong": 0.4,
+   "none": 89.4,
+   "false_answers": 1.2
+  },
+  {
+   "limit": 0.82,
+   "right": 9.7,
+   "wrong": 0.3,
+   "none": 90.0,
+   "false_answers": 1.2
+  },
+  {
+   "limit": 0.825,
+   "right": 9.0,
+   "wrong": 0.3,
+   "none": 90.7,
+   "false_answers": 1.2
+  },
+  {
+   "limit": 0.83,
+   "right": 8.5,
+   "wrong": 0.2,
+   "none": 91.3,
+   "false_answers": 1.1
+  },
+  {
+   "limit": 0.835,
+   "right": 7.9,
+   "wrong": 0.2,
+   "none": 91.9,
+   "false_answers": 1.0
+  },
+  {
+   "limit": 0.84,
+   "right": 7.5,
+   "wrong": 0.2,
+   "none": 92.4,
+   "false_answers": 0.9
+  },
+  {
+   "limit": 0.845,
+   "right": 6.8,
+   "wrong": 0.1,
+   "none": 93.1,
+   "false_answers": 0.7
+  },
+  {
+   "limit": 0.85,
+   "right": 6.2,
+   "wrong": 0.1,
+   "none": 93.8,
+   "false_answers": 0.7
+  },
+  {
+   "limit": 0.855,
+   "right": 5.7,
+   "wrong": 0.1,
+   "none": 94.2,
+   "false_answers": 0.5
+  },
+  {
+   "limit": 0.86,
+   "right": 5.1,
+   "wrong": 0.1,
+   "none": 94.8,
+   "false_answers": 0.5
+  },
+  {
+   "limit": 0.865,
+   "right": 4.6,
+   "wrong": 0.0,
+   "none": 95.3,
+   "false_answers": 0.5
+  },
+  {
+   "limit": 0.87,
+   "right": 4.3,
+   "wrong": 0.0,
+   "none": 95.7,
+   "false_answers": 0.4
+  },
+  {
+   "limit": 0.875,
+   "right": 3.8,
+   "wrong": 0.0,
+   "none": 96.2,
+   "false_answers": 0.3
+  },
+  {
+   "limit": 0.88,
+   "right": 3.6,
+   "wrong": 0.0,
+   "none": 96.4,
+   "false_answers": 0.3
+  },
+  {
+   "limit": 0.885,
+   "right": 3.2,
+   "wrong": 0.0,
+   "none": 96.8,
+   "false_answers": 0.2
+  },
+  {
+   "limit": 0.89,
+   "right": 2.8,
+   "wrong": 0.0,
+   "none": 97.2,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.895,
+   "right": 2.5,
+   "wrong": 0.0,
+   "none": 97.5,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.9,
+   "right": 2.1,
+   "wrong": 0.0,
+   "none": 97.9,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.905,
+   "right": 1.8,
+   "wrong": 0.0,
+   "none": 98.2,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.91,
+   "right": 1.5,
+   "wrong": 0.0,
+   "none": 98.5,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.915,
+   "right": 1.2,
+   "wrong": 0.0,
+   "none": 98.8,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.92,
+   "right": 0.9,
+   "wrong": 0.0,
+   "none": 99.1,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.925,
+   "right": 0.8,
+   "wrong": 0.0,
+   "none": 99.2,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.93,
+   "right": 0.7,
+   "wrong": 0.0,
+   "none": 99.3,
+   "false_answers": 0.1
+  },
+  {
+   "limit": 0.935,
+   "right": 0.5,
+   "wrong": 0.0,
+   "none": 99.5,
+   "false_answers": 0.0
+  },
+  {
+   "limit": 0.94,
+   "right": 0.4,
+   "wrong": 0.0,
+   "none": 99.6,
+   "false_answers": 0.0
+  },
+  {
+   "limit": 0.945,
+   "right": 0.3,
+   "wrong": 0.0,
+   "none": 99.7,
+   "false_answers": 0.0
+  },
+  {
+   "limit": 0.95,
+   "right": 0.2,
+   "wrong": 0.0,
+   "none": 99.8,
+   "false_answers": 0.0
+  }
+ ],
+ "before_and_after": {
+  "clean": {
+   "photos": 185,
+   "first_before": 84.9,
+   "first_after": 97.8,
+   "before": {
+    "number": 0.0,
+    "right": 85.8,
+    "wrong": 14.2,
+    "none": 0.0,
+    "false_answers": 100.0
+   },
+   "after": {
+    "number": 0.0,
+    "right": 71.8,
+    "wrong": 0.0,
+    "none": 28.2,
+    "false_answers": 12.4
+   }
+  },
+  "phone": {
+   "photos": 994,
+   "before": {
+    "number": 0.0,
+    "right": 39.2,
+    "wrong": 60.8,
+    "none": 0.0,
+    "false_answers": 100.0
+   },
+   "after": {
+    "number": 4.6,
+    "right": 29.2,
+    "wrong": 7.4,
+    "none": 58.9,
+    "false_answers": 14.8
+   }
+  },
+  "readable_number": {
+   "photos": 43,
+   "before": 4.7,
+   "after": 73.4
+  }
+ },
+ "workflow": {
+  "street": {
+   "photos": 287,
+   "before": 15,
+   "after": 57
+  },
+  "label": {
+   "photos": 114,
+   "before": 29.3,
+   "after": 43.5
+  }
+ },
+ "live_test": {
+  "photos": 185,
+  "right": 94.6,
+  "wrong": 1.6,
+  "none": 3.8
+ }
+}

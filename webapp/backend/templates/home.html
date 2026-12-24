@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block main %}
+<div class="intro">
+  <h1>Find the right car part</h1>
+  <p>Send a photo of the part or its label, or type a number or a name. If we are not sure, we tell you.</p>
+</div>
+{% if error %}<p class="alert critical" role="alert" id="form-error">{{ error }}</p>{% endif %}
+
+<div class="finder">
+  <section class="card" aria-labelledby="photo-title">
+    <h2 id="photo-title">With a photo</h2>
+    <form action="/search/photo" method="post" enctype="multipart/form-data" id="photo-form">
+      <div class="drop" id="drop">
+        <label for="photo" class="drop-label">
+          <svg viewBox="0 0 48 48" width="48" height="48" aria-hidden="true"><path d="M6 15h9l3-5h12l3 5h9v24H6z" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><circle cx="24" cy="26" r="7.5" fill="none" stroke="currentColor" stroke-width="3"/></svg>
+          <span class="drop-main">Take or choose a photo</span>
+          <span class="hint" id="photo-hint">JPG, PNG or WebP, up to {{ max_mb }} MB. A clear photo of the label works best.</span>
+        </label>
+        <input type="file" id="photo" name="photo" accept="image/jpeg,image/png,image/webp" required aria-describedby="photo-hint">
+      </div>
+      <div class="cropper" id="cropper" hidden>
+        <div class="stage" id="stage"><img id="preview" alt="Your photo"><div class="cropbox" id="cropbox" tabindex="0" role="group" aria-label="Box around the part. Arrow keys move it, Shift and arrow keys change its size." hidden></div></div>
+        <p class="hint" id="crop-text">Other things in the photo? Draw a box around the part with your finger or mouse.</p>
+        <p class="row"><button type="button" class="secondary" id="crop-add">Add a box</button>
+          <button type="button" class="secondary" id="crop-clear" hidden>Remove the box</button>
+          <button type="button" class="secondary" id="photo-change">Other photo</button></p>
+      </div>
+      <input type="hidden" name="crop" id="crop">
+      <fieldset class="options">
+        <legend class="visually-hidden">Options</legend>
+        <label><input type="checkbox" name="read_label" value="1" checked> Read the part number on the label</label>
+        <label><input type="checkbox" name="keep_photo" value="1"> The shop may keep my photo to check the answer</label>
+      </fieldset>
+      <button class="main-button" type="submit">Find this part</button>
+      <p class="working" id="photo-working" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <section class="card" aria-labelledby="text-title">
+    <h2 id="text-title">With words or a number</h2>
+    <form action="/search/text" method="get" id="text-form">
+      <label for="q">Part number or name (English or French)</label>
+      <input type="search" id="q" name="q" value="{{ q }}" maxlength="200" required autocomplete="off" enterkeyhint="search">
+      <button class="main-button" type="submit">Search</button>
+      <p class="working" id="text-working" role="status" aria-live="polite"></p>
+    </form>
+    <p class="hint">Try one of these:</p>
+    <ul class="chips">
+      {% for e in examples %}<li><a href="/search/text?q={{ e | urlencode }}">{{ e }}</a></li>{% endfor %}
+    </ul>
+  </section>
+</div>
+
+<section aria-labelledby="types-title">
+  <h2 id="types-title">Or look in the catalogue: {{ "{:,}".format(n_parts) }} parts of {{ types | length }} types</h2>
+  <ul class="types">
+    {% for t in types %}<li><a href="/parts?type={{ t.code | urlencode }}">{{ t.display_name }} <span class="count">{{ t.n_parts }}</span></a></li>{% endfor %}
+  </ul>
+</section>
+{% endblock %}

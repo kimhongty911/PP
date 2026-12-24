@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% from "_parts.html" import csrf %}
+{% block title %}System{% endblock %}
+{% block main %}
+<h1>System</h1>
+{% if error %}<p class="alert critical" role="alert">{{ error }}</p>{% endif %}
+{% if done %}<p class="alert good" role="status">{{ {"backup": "The backup is made and checked.", "user": "The accounts are saved.", "password": "The new password is saved. The user has to sign in again."}[done] }}</p>{% endif %}
+<dl class="tiles">
+  <div class="tile"><dt>AI models</dt><dd>{{ models.values() | select | list | length }} of {{ models | length }}</dd><dd>{% if models.values() | reject | list %}still loading: {% for m, ok in models.items() if not ok %}{{ m }}{{ "" if loop.last else ", " }}{% endfor %}{% else %}all ready{% endif %}</dd></div>
+  <div class="tile"><dt>Requests, last hour</dt><dd>{{ "{:,}".format(n_requests) }}</dd><dd>{{ n_errors }} failed</dd></div>
+  <div class="tile"><dt>Photo search</dt><dd>{{ "%.1f s" | format(photo_p95) if n_photo else "–" }}</dd><dd>95% are faster (last hour: {{ n_photo }})</dd></div>
+  <div class="tile"><dt>Text search</dt><dd>{{ "%.2f s" | format(text_p95) if n_text else "–" }}</dd><dd>95% are faster (last hour: {{ n_text }})</dd></div>
+  <div class="tile"><dt>Running for</dt><dd>{{ "%.1f h" | format(uptime_h) }}</dd><dd>version {{ version }}, database {{ db_version }}</dd></div>
+</dl>
+<div class="two">
+  <section class="card" aria-labelledby="alerts-title"><h2 id="alerts-title">Alerts</h2>
+    {% if alerts %}<div class="scroll"><table class="list"><thead><tr><th>Since</th><th>Alert</th><th>State</th></tr></thead><tbody>
+    {% for a in alerts %}<tr><td>{{ a.opened_at | day }}</td><td>{{ a.message }}</td><td>{{ "solved " ~ (a.closed_at | day) if a.closed_at else "open" }}</td></tr>{% endfor %}</tbody></table></div>
+    {% else %}<p>No alerts so far. The system checks errors, speed, models, disk space and backups every 15 seconds.</p>{% endif %}
+  </section>
+  <section class="card" id="backups" aria-labelledby="backup-title"><h2 id="backup-title">Backups</h2>
+    <form method="post" action="/admin/backup" data-working="Making the backup…">{{ csrf(user) }}<button class="main-button" type="submit">Make a backup now</button></form>
+    {% if backups %}<ul class="plain">{% for name, mb in backups[:14] %}<li>{{ name }} <span class="hint">{{ mb }} MB</span></li>{% endfor %}</ul>{% else %}<p>No backup yet.</p>{% endif %}
+    <p class="hint">To put a backup back: stop the program, then run <code>python -m backend.manage restore --env {{ env }}</code></p>
+  </section>
+</div>
+<section class="card" id="users" aria-labelledby="users-title"><h2 id="users-title">Accounts of the staff</h2>
+  <div class="scroll"><table class="list"><thead><tr><th>Name</th><th>Role</th><th>State</th><th>New password</th><th>On or off</th></tr></thead><tbody>
+  {% for u in users %}
+  <tr><td>{{ u.username }}</td><td>{{ u.role }}</td><td>{{ "on" if u.is_active else "off" }}</td>
+    <td><form class="inline" method="post" action="/admin/users/{{ u.user_id }}/password">{{ csrf(user) }}
+      <label class="visually-hidden" for="pw-{{ u.user_id }}">New password for {{ u.username }}</label>
+      <input id="pw-{{ u.user_id }}" type="password" name="password" minlength="10" maxlength="200" required autocomplete="new-password"><button class="secondary" type="submit">Set</button></form></td>
+    <td><form class="inline" method="post" action="/admin/users/{{ u.user_id }}/active">{{ csrf(user) }}
+      <button class="secondary" name="active" value="{{ 'false' if u.is_active else 'true' }}">{{ "Switch off" if u.is_active else "Switch on" }}<span class="visually-hidden"> {{ u.username }}</span></button></form></td></tr>
+  {% endfor %}</tbody></table></div>
+  <h3>Add an account</h3>
+  <form class="form pair" method="post" action="/admin/users">{{ csrf(user) }}
+    <div><label for="username">User name</label><input id="username" name="username" required minlength="3" maxlength="40" autocomplete="off"></div>
+    <div><label for="password">Password (10 characters or more)</label><input id="password" name="password" type="password" required minlength="10" maxlength="200" autocomplete="new-password"></div>
+    <div><label for="role">Role</label><select id="role" name="role"><option value="staff">staff: parts, photos, checks</option><option value="admin">admin: also accounts and backups</option></select></div>
+    <div class="filter-go"><button class="main-button" type="submit">Add</button></div>
+  </form>
+</section>
+<section class="card" aria-labelledby="log-title"><h2 id="log-title">Who changed what</h2>
+  <div class="scroll" tabindex="0" role="region" aria-label="Table of the changes"><table class="list"><thead><tr><th>Time</th><th>Who</th><th>What</th><th>Details</th></tr></thead><tbody>
+  {% for a in audit %}<tr><td>{{ a.created_at | day }}</td><td>{{ a.username or "command line" }}</td><td>{{ a.action }} {{ a.entity }} {{ a.entity_id if a.entity != "shop photo" }}</td><td>{{ a.detail | truncate(120, True) }}</td></tr>{% endfor %}</tbody></table></div>
+</section>
+{% endblock %}

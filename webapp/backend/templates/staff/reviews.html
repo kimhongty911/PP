@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% from "_parts.html" import csrf %}
+{% block title %}Answers to check{% endblock %}
+{% block main %}
+<div class="head-row"><h1>Answers to check</h1>
+  <nav class="periods" aria-label="Show"><a href="/staff/reviews"{% if status == "open" %} aria-current="true"{% endif %}>Open</a><a href="/staff/reviews?status=done"{% if status == "done" %} aria-current="true"{% endif %}>Done</a></nav></div>
+<p>An answer comes here when a customer calls it wrong, or when the label and the photo do not agree.</p>
+{% for r in rows %}
+<article class="card review">
+  {% if r.photo_file %}<a href="/search/{{ r.search_id }}/photo"><img src="/search/{{ r.search_id }}/photo" alt="Photo of the customer" width="140" height="140" loading="lazy"></a>{% endif %}
+  <div>
+    <h2>{{ "Typed: " ~ r.query_text if r.kind == "text" else "Photo search" }}</h2>
+    <p>Our answer: <strong>{{ r.type_name if r.search_status == "MATCH" else "No match" }}</strong> ({{ r.route | evidence }})</p>
+    <p>Why it is here: {{ r.reason }}{% if r.comment %}. The customer wrote: “{{ r.comment }}”{% endif %}</p>
+    <p class="hint">{{ r.created_at | day }} · <a href="/search/{{ r.search_id }}">See the answer</a></p>
+    {% if r.status == "open" %}
+    <form method="post" action="/staff/reviews/{{ r.review_id }}">{{ csrf(user) }}
+      <label for="note-{{ r.review_id }}">What was the problem? What did you do?</label>
+      <input id="note-{{ r.review_id }}" name="note" maxlength="500">
+      <button class="secondary" type="submit">Done</button></form>
+    {% else %}<p>Done by {{ r.resolved_by_name or "a former user" }}, {{ r.resolved_at | day }}{% if r.note %}: {{ r.note }}{% endif %}</p>{% endif %}
+  </div>
+</article>
+{% else %}
+<div class="card"><p>{{ "Nothing to check. Well done!" if status == "open" else "No finished checks yet." }}</p></div>
+{% endfor %}
+{% endblock %}

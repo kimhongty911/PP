@@ -1,0 +1,127 @@
+run,started,step,result,seconds,build,commit,detail
+20261222-214821.919,2026-12-22 21:48,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.739130434782609)
+20261222-214821.919,2026-12-22 21:48,browser tests,passed,13.9,,69af225 + changes,18 passed
+20261222-214821.919,2026-12-22 21:49,tests,passed,39.0,,69af225 + changes,"273 passed, 3 warnings; coverage 95%"
+20261222-214821.919,2026-12-22 21:49,build,passed,2.7,,69af225 + changes,
+20261222-214821.919,2026-12-22 21:49,release dev,passed,29.7,1.0.0-20261222.214900,69af225 + changes,"7 of 7 smoke checks right, ready after 17 s"
+20261222-214821.919,2026-12-22 21:49,release uat,passed,21.0,1.0.0-20261222.214900,69af225 + changes,"7 of 7 smoke checks right, ready after 12 s"
+20261222-221233.082,2026-12-22 22:12,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.7533333333333334)
+20261222-221233.082,2026-12-22 22:12,browser tests,passed,25.7,,69af225 + changes,18 passed
+20261222-221233.082,2026-12-22 22:13,tests,passed,47.5,,69af225 + changes,"277 passed, 3 warnings; coverage 95%"
+20261222-221233.082,2026-12-22 22:13,build,passed,5.3,,69af225 + changes,
+20261222-221233.082,2026-12-22 22:13,release dev,passed,20.7,1.0.0-20261222.221320,69af225 + changes,"7 of 7 smoke checks right, ready after 12 s"
+20261222-221233.082,2026-12-22 22:14,release uat,passed,20.8,1.0.0-20261222.221320,69af225 + changes,"7 of 7 smoke checks right, ready after 13 s"
+20261223-123921.608,2026-12-23 12:39,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.7533333333333334)
+20261223-123921.608,2026-12-23 12:39,browser tests,passed,29.2,,69af225 + changes,18 passed
+20261223-123921.608,2026-12-23 12:40,tests,FAILED,49.7,,69af225 + changes,"1 failed, 276 passed, 3 warnings in 48.10s (see outputs\tests\tests.log)"
+20261223-124204.679,2026-12-23 12:42,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.7533333333333334)
+20261223-124204.679,2026-12-23 12:42,browser tests,passed,11.8,,69af225 + changes,18 passed
+20261223-124204.679,2026-12-23 12:42,tests,passed,40.1,,69af225 + changes,"277 passed, 3 warnings; coverage 95%"
+20261223-124204.679,2026-12-23 12:42,build,passed,2.7,,69af225 + changes,
+20261223-124204.679,2026-12-23 12:43,release dev,passed,20.2,1.0.0-20261223.124244,69af225 + changes,"7 of 7 smoke checks right, ready after 13 s"
+20261223-124204.679,2026-12-23 12:43,release uat,passed,20.8,1.0.0-20261223.124244,69af225 + changes,"7 of 7 smoke checks right, ready after 13 s"
+20261223-130010.737,2026-12-23 13:00,lint,passed,1.3,,69af225 + changes,no findings; average complexity: a (2.7533333333333334)
+20261223-130010.737,2026-12-23 13:00,tests,FAILED,6.7,,69af225 + changes,warnings.warn(pytest.PytestUnraisableExceptionWarning(msg)) (see outputs\tests\tests.log)
+20261223-143857.980,2026-12-23 14:38,lint,passed,1.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-143857.980,2026-12-23 14:39,tests,FAILED,5.7,,69af225 + changes,1 error in 5.10s (see outputs\tests\tests.log)
+20261223-143857.980,2026-12-23 14:39,browser tests,FAILED,9.0,,69af225 + changes,"File ""E:\Car\.venv\Lib\site-packages\playwright\sync_api\_context_manager.py"", line 66 in greenlet_main (see outputs\tests\browser_tests.log)"
+20261223-144036.799,2026-12-23 14:40,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-144036.799,2026-12-23 14:40,tests,FAILED,19.2,,69af225 + changes,"1 failed, 303 passed, 3 warnings in 18.65s (see outputs\tests\tests.log)"
+20261223-144036.799,2026-12-23 14:41,browser tests,passed,12.3,,69af225 + changes,19 passed
+20261223-144118.845,2026-12-23 14:41,lint,FAILED,0.1,,69af225 + changes,Found 1 error. (see outputs\tests\lint.log)
+20261223-144118.845,2026-12-23 14:42,tests,passed,65.2,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-144118.845,2026-12-23 14:42,browser tests,passed,17.9,,69af225 + changes,19 passed
+20261223-144250.841,2026-12-23 14:42,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-144250.841,2026-12-23 14:43,tests,passed,65.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-144250.841,2026-12-23 14:44,browser tests,passed,19.2,,69af225 + changes,19 passed
+20261223-144250.841,2026-12-23 14:44,build,passed,3.0,,69af225 + changes,
+20261223-192028.054,2026-12-23 19:20,lint,passed,1.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-192028.054,2026-12-23 19:21,tests,passed,64.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-192028.054,2026-12-23 19:21,browser tests,passed,17.2,,69af225 + changes,19 passed
+20261223-192028.054,2026-12-23 19:21,build,passed,2.9,,69af225 + changes,
+20261223-205904.923,2026-12-23 20:59,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-205904.923,2026-12-23 21:00,tests,passed,67.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-205904.923,2026-12-23 21:00,browser tests,passed,18.8,,69af225 + changes,19 passed
+20261223-205904.923,2026-12-23 21:00,build,passed,3.0,,69af225 + changes,
+20261223-210034.757,2026-12-23 21:00,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210034.757,2026-12-23 21:01,tests,passed,65.5,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210034.757,2026-12-23 21:02,browser tests,passed,27.5,,69af225 + changes,19 passed
+20261223-210034.757,2026-12-23 21:02,build,passed,2.8,,69af225 + changes,
+20261223-210211.267,2026-12-23 21:02,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210211.267,2026-12-23 21:03,tests,passed,65.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210211.267,2026-12-23 21:03,browser tests,passed,17.5,,69af225 + changes,19 passed
+20261223-210211.267,2026-12-23 21:03,build,passed,2.9,,69af225 + changes,
+20261223-210337.515,2026-12-23 21:03,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210337.515,2026-12-23 21:04,tests,passed,65.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210337.515,2026-12-23 21:05,browser tests,passed,17.5,,69af225 + changes,19 passed
+20261223-210337.515,2026-12-23 21:05,build,passed,2.9,,69af225 + changes,
+20261223-210503.808,2026-12-23 21:05,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210503.808,2026-12-23 21:06,tests,passed,64.8,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210503.808,2026-12-23 21:06,browser tests,passed,17.4,,69af225 + changes,19 passed
+20261223-210503.808,2026-12-23 21:06,build,passed,2.9,,69af225 + changes,
+20261223-210629.511,2026-12-23 21:06,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210629.511,2026-12-23 21:07,tests,passed,66.5,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210629.511,2026-12-23 21:08,browser tests,passed,27.4,,69af225 + changes,19 passed
+20261223-210629.511,2026-12-23 21:08,build,passed,2.9,,69af225 + changes,
+20261223-210806.976,2026-12-23 21:08,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210806.976,2026-12-23 21:09,tests,passed,65.3,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210806.976,2026-12-23 21:09,browser tests,passed,18.0,,69af225 + changes,19 passed
+20261223-210806.976,2026-12-23 21:09,build,passed,2.9,,69af225 + changes,
+20261223-210933.893,2026-12-23 21:09,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-210933.893,2026-12-23 21:10,tests,passed,64.6,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-210933.893,2026-12-23 21:10,browser tests,passed,18.2,,69af225 + changes,19 passed
+20261223-210933.893,2026-12-23 21:10,build,passed,3.0,,69af225 + changes,
+20261223-211100.338,2026-12-23 21:11,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-211100.338,2026-12-23 21:18,tests,passed,469.4,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-211100.338,2026-12-23 21:19,browser tests,passed,19.0,,69af225 + changes,19 passed
+20261223-211100.338,2026-12-23 21:19,build,passed,2.9,,69af225 + changes,
+20261223-211912.319,2026-12-23 21:19,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-211912.319,2026-12-23 21:20,tests,passed,66.7,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-211912.319,2026-12-23 21:20,browser tests,passed,29.9,,69af225 + changes,19 passed
+20261223-211912.319,2026-12-23 21:20,build,passed,2.9,,69af225 + changes,
+20261223-212052.678,2026-12-23 21:20,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212052.678,2026-12-23 21:21,tests,passed,64.8,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212052.678,2026-12-23 21:22,browser tests,passed,18.5,,69af225 + changes,19 passed
+20261223-212052.678,2026-12-23 21:22,build,passed,2.9,,69af225 + changes,
+20261223-212219.447,2026-12-23 21:22,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212219.447,2026-12-23 21:23,tests,passed,63.5,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212219.447,2026-12-23 21:23,browser tests,passed,18.2,,69af225 + changes,19 passed
+20261223-212219.447,2026-12-23 21:23,build,passed,2.9,,69af225 + changes,
+20261223-212344.711,2026-12-23 21:23,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212344.711,2026-12-23 21:24,tests,passed,67.1,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212344.711,2026-12-23 21:25,browser tests,passed,22.5,,69af225 + changes,19 passed
+20261223-212344.711,2026-12-23 21:25,build,passed,3.3,,69af225 + changes,
+20261223-212518.578,2026-12-23 21:25,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212518.578,2026-12-23 21:26,tests,passed,69.2,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212518.578,2026-12-23 21:26,browser tests,passed,19.7,,69af225 + changes,19 passed
+20261223-212518.578,2026-12-23 21:26,build,passed,3.0,,69af225 + changes,
+20261223-212651.123,2026-12-23 21:26,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212651.123,2026-12-23 21:27,tests,passed,66.5,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212651.123,2026-12-23 21:28,browser tests,passed,28.4,,69af225 + changes,19 passed
+20261223-212651.123,2026-12-23 21:28,build,passed,3.0,,69af225 + changes,
+20261223-212829.577,2026-12-23 21:28,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212829.577,2026-12-23 21:29,tests,passed,65.6,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212829.577,2026-12-23 21:29,browser tests,passed,18.6,,69af225 + changes,19 passed
+20261223-212829.577,2026-12-23 21:29,build,passed,2.9,,69af225 + changes,
+20261223-212957.390,2026-12-23 21:29,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-212957.390,2026-12-23 21:31,tests,passed,66.8,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-212957.390,2026-12-23 21:31,browser tests,passed,20.2,,69af225 + changes,19 passed
+20261223-212957.390,2026-12-23 21:31,build,passed,3.1,,69af225 + changes,
+20261223-213128.177,2026-12-23 21:31,lint,passed,0.3,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-213128.177,2026-12-23 21:32,tests,passed,71.6,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-213128.177,2026-12-23 21:33,browser tests,passed,23.9,,69af225 + changes,19 passed
+20261223-213128.177,2026-12-23 21:33,build,passed,3.7,,69af225 + changes,
+20261223-213308.252,2026-12-23 21:33,lint,passed,0.4,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-213308.252,2026-12-23 21:34,tests,passed,65.9,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-213308.252,2026-12-23 21:34,browser tests,passed,18.2,,69af225 + changes,19 passed
+20261223-213308.252,2026-12-23 21:34,build,passed,2.8,,69af225 + changes,
+20261223-213436.345,2026-12-23 21:34,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-213436.345,2026-12-23 21:35,tests,passed,60.5,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-213436.345,2026-12-23 21:35,browser tests,passed,17.6,,69af225 + changes,19 passed
+20261223-213436.345,2026-12-23 21:35,build,passed,2.8,,69af225 + changes,
+20261223-213600.046,2026-12-23 21:36,lint,passed,0.2,,69af225 + changes,no findings; average complexity: a (2.8173076923076925)
+20261223-213600.046,2026-12-23 21:37,tests,passed,65.4,,69af225 + changes,"304 passed, 3 warnings; coverage 95%"
+20261223-213600.046,2026-12-23 21:37,browser tests,passed,18.1,,69af225 + changes,19 passed
+20261223-213600.046,2026-12-23 21:37,build,passed,2.9,,69af225 + changes,
+20261223-213600.046,2026-12-23 21:37,release dev,passed,23.2,1.2.0-20261223.213723,69af225 + changes,"7 of 7 smoke checks right, ready after 14 s"
+20261223-213600.046,2026-12-23 21:38,release uat,passed,21.2,1.2.0-20261223.213723,69af225 + changes,"7 of 7 smoke checks right, ready after 12 s"
