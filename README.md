@@ -1,158 +1,166 @@
-# Data Analysis and Machine Learning for Car Part Retrieval
+<p align="center">
+  <img src="docs/images/banner.png" width="100%" alt="Car Part Finder: send a photo, get the right part, or an honest “No match”">
+</p>
 
-**Car Part Finder**, the web app of this project. Group 7, Project Practicum, Royal University of Phnom Penh.
+<h1 align="center">Data Analysis and Machine Learning<br>for Car Part Retrieval</h1>
 
-Take a photo of a car part, or type its number or name. The system answers with the **exact part number** when it can
-read it, with the **part type** when it can only see the part, and with **“No match”** when it is not sure. It runs on
-one computer in the shop, without internet and without a graphics card.
+<p align="center">
+  <b>Group 7</b> · Project Practicum · Data Science and Engineering<br>
+  Royal University of Phnom Penh · Lecturer: Mr. Chap Chanpiseth
+</p>
 
-<img src="docs/images/home_phone.png" width="240" alt="First page on a phone"> <img src="docs/images/result_label.png" width="240" alt="Exact part number">
+<p align="center">
+  <a href="https://github.com/kimhongty911/PP/actions/workflows/ci.yml"><img src="https://github.com/kimhongty911/PP/actions/workflows/ci.yml/badge.svg" alt="Automatic checks"></a>
+  <img src="https://img.shields.io/badge/version-1.2.0-B06E1E" alt="Version 1.2.0">
+  <img src="https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white" alt="Python 3.12 or newer">
+  <img src="https://img.shields.io/badge/Node.js-22%2B-3C873A?logo=nodedotjs&logoColor=white" alt="Node.js 22 or newer">
+</p>
 
-## Start the web app
+<p align="center">
+  <a href="report/Final_Report_Car_Part_Retrieval.pdf"><b>Final report</b></a> ·
+  <a href="slides/Final_Presentation.pdf"><b>Slides</b></a> ·
+  <a href="#results"><b>Results</b></a> ·
+  <a href="#start-the-web-demo"><b>Web demo</b></a> ·
+  <a href="#documents"><b>Documents</b></a>
+</p>
 
-```bash
-cd webapp
-npm start
-```
+## The problem
 
-<img src="docs/images/webapp_test.png" width="620" alt="The page Test: every answer of the AI is checked">
+A customer has an old car part in the hand, but does not know its name or its number. Many parts look the same, and the wrong
+one does not fit the car. In the USA, about **1 in 5** car parts bought online is sent back
+(National Retail Federation, in MOTOR magazine, 2023).
 
-The browser opens http://localhost:3000 with four pages: **Demo** (your own photo, words, or eight ready demos), **Test** (the AI
-answers test photos and every answer is checked), **Results** and **How it works**. Before a presentation, `npm run check` says if
-everything is ready. All commands: [webapp/README.md](webapp/README.md). New computer: [docs/OPERATIONS.md](docs/OPERATIONS.md), section 1.
+**Car Part Finder** is our system for this problem. It looks at a photo of the part, reads its label, and searches a shop list
+of 1,892 parts. When it is not sure, it says so.
 
-One search in the terminal, without the web app:
+## Our three goals
 
-```bash
-..\.venv\Scripts\activate          # on our laptop: use the Python of the project
-cd code
-python find_car_part.py ../demo/photos/1_battery.jpg
-python find_car_part.py --text "front brake pads"
-```
+| | Goal | Result | Reached? |
+|:-:|---|---|:-:|
+| **1** | Find the part from a **photo** | Right part type: 98% of clean photos, 50% of customer photos | **Yes** |
+| **2** | Say **“No match”** when not sure | Wrong answers on customer photos: from 50% down to 7% | **Mostly** |
+| **3** | Read the **number** on the label | 73% of the readable numbers found, no wrong number | **Yes** |
 
-## Folders
+## What the customer sees
 
-```
-car-part-retrieval/
-├── README.md        start here
-├── code/            the AI code and the study
-│   ├── car_part_retrieval/    one file per step: YOLOv8, CLIP, PaddleOCR, BGE-M3, FAISS, combine and rank
-│   ├── scripts/               the study, one step per file (00 to 31)
-│   ├── find_car_part.py       one search in the terminal
-│   └── config.yaml            the limits for “Probably” and “No match”
-├── data/            the datasets: catalogue/ (parts, names, searches), raw/ (downloads, not in git)
-├── outputs/         trained models and the results of each step (not in git)
-├── webapp/          the web app
-│   ├── frontend/              the pages (Node.js)
-│   ├── backend/               AI search, database, staff pages (Python)
-│   └── pipeline.py            tests, build and release
-├── demo/            photos for the demo, and saved results
-├── tests/           automatic tests
-├── docs/            requirements, architecture, results, user guide
-├── report/          the final report, the two requirement documents, and the guidelines of the university
-└── slides/          the final presentation, and the slides of each progress report
-```
-
-Commands of the study are typed in `code/`, commands of the web app in `webapp/`, tests in the project folder.
-
-## Results in short
-
-| Test | Before | Now |
-|---|---|---|
-| Right part type first (Recall@1), 185 clean test photos | 0.849 | **0.978** |
-| Wrong answers on parts the shop has | 14.2% | **0%** |
-| Parts the shop does not have that still get an answer (FAR) | 100% | **12.4%** |
-| 994 phone photos of real customers: right / wrong answers | 39% / 61% | 34% / **7%** (the rest: “No match”) |
-| Exact part number found when a person can read it on the photo (43 photos) | 5% | **73%**, none wrong |
-
-“Before” is the pipeline we started from: the same CLIP model, no adapter, no “No match”. Rows 1 to 3 count only the sure
-answers. With the “Probably” answers, made for phone photos, the clean photos get 93% right, 2.5% wrong and 31% FAR.
-Everything we measured, also what did not work: [docs/RESULTS.md](docs/RESULTS.md).
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/result_label.png" alt="Answer page: exact part number PH4967"></td>
+    <td align="center" width="33%"><img src="docs/images/result_probably.png" alt="Answer page: probably a headlight"></td>
+    <td align="center" width="33%"><img src="docs/images/result_none.png" alt="Answer page: no match, with tips for a better photo"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Exact part number</b><br>The system read the label.</td>
+    <td align="center"><b>Part type</b><br>“Looks like” when sure,<br>“Probably” when less sure.</td>
+    <td align="center"><b>No match</b><br>Not sure, so it does not guess.<br>It gives tips for a better photo.</td>
+  </tr>
+</table>
 
 ## How it works
 
-```mermaid
-flowchart TD
-  photo([1. The customer sends a photo]) --> yolo[2. YOLOv8 finds and crops the part]
-  yolo --> clip[CLIP + our adapter:<br/>photo → vector]
-  yolo --> ocr[PaddleOCR reads<br/>the text on the label]
-  subgraph image[Image branch]
-    clip --> faiss1[FAISS: the most<br/>similar photos]
-  end
-  subgraph text[Text branch]
-    ocr --> bge[Part numbers, and BGE-M3:<br/>words → vector]
-    bge --> faiss2[FAISS: the catalogue text<br/>with the same meaning]
-  end
-  faiss1 --> combine[3. Combine and rank the candidates]
-  faiss2 --> combine
-  combine --> answer([4. Part number, part type, or “No match”])
+<p align="center">
+  <img src="docs/images/four_steps.png" width="100%" alt="Four steps: find with YOLOv8, look with CLIP and our adapter, read with PaddleOCR and BGE-M3, search with FAISS. The answer is a part number, a part type or “No match”.">
+</p>
+
+- **Our own training.** We added a small network, the *adapter*, to CLIP and trained it with 8,739 photos of car parts.
+- **The number comes first.** A number on the label gives the exact part. Without a number, the look and the words decide.
+- **The limit for “No match”** is measured on photos. It is not a guess.
+- **A normal laptop is enough.** No internet and no graphics card. 95% of the photo searches take less than 2 seconds.
+
+More pictures and all error cases: [Architecture](docs/ARCHITECTURE.md).
+
+## The data
+
+| Data | Size | Used for |
+|---|--:|---|
+| [Photos of 50 types of car parts](https://www.kaggle.com/datasets/gpiosenka/car-parts-40-classes) (Kaggle) | 9,112 photos | Training and the clean test |
+| Shop list, chosen from 2 million products ([Amazon Reviews 2023](https://amazon-reviews-2023.github.io/)) | 1,892 parts | The parts that we search |
+| Photos from real customers (the same source) | 1,992 photos | The hardest test |
+| [Photos of whole cars](https://docs.ultralytics.com/datasets/segment/carparts-seg/) (Ultralytics) | 3,833 photos | Training YOLOv8 |
+| Real customer searches ([Amazon Science](https://github.com/amazon-science/esci-data)) | 782 searches | Test of the typed search |
+
+**A fair test.** 65 of the 250 test photos were almost the same as a training photo. We removed them, so the clean test has
+185 photos. How we collected and cleaned everything: [Data](docs/REAL_DATA.md) and [Shop catalogue](docs/SHOP_CATALOGUE.md).
+
+## Results
+
+<p align="center">
+  <img src="docs/images/results.png" width="100%" alt="Goal 1: right answers go from 92 to 98 percent on 185 clean photos and from 37 to 50 percent on 994 customer photos. Goal 2: wrong answers go from 50 to 7 percent. Goal 3: 73 percent of the readable numbers are found, none wrong, and 99.6 percent of the typed numbers find the exact part.">
+</p>
+
+A *right* answer means: the right part type comes first.
+
+**What is not perfect yet**
+
+| Today | Next step |
+|---|---|
+| The shop does not have the part: 15% false answers (goal: 12%) | Train with more customer photos |
+| Only our team has tested the system | Test it with 5 to 8 other people |
+| We have no partner shop yet | Try it in a shop in Phnom Penh |
+
+All tests, also the ones that did not work well: [Results](docs/RESULTS.md).
+
+## Start the web demo
+
+The web demo is a simple website to show and test the system.
+
+```bash
+cd webapp
+npm install        # only the first time
+npm start          # opens http://localhost:3000
 ```
 
-- **Step 1 is careful.** YOLOv8 knows lights, mirrors and wheels. Its crop is searched only when CLIP agrees with it; otherwise
-  the whole photo is searched, or the box that the customer drew.
-- **A part number that was read decides.** Then the look, then look and words together. The parts whose photo and text are
-  most like the customer's photo come first.
-- **“Probably” or “No match” when unsure.** The limits are measured on photos, not guessed.
-- **Typed words** are compared with part numbers, then with part names, then by meaning (BGE-M3 and FAISS).
+<p align="center">
+  <img src="docs/images/webapp_test.png" width="100%" alt="The page “Test” of the web demo: 9 of 10 photos right, every answer is checked">
+</p>
 
-Diagrams of every step and every error case: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+On the page **Demo** you search with your own photo or words. On the page **Test** the system answers test photos, and every
+answer is checked in front of you.
+
+> [!NOTE]
+> The trained models are too big for GitHub, and we do not share the Amazon photos. On a new computer, first follow
+> [Install once](docs/OPERATIONS.md#1-install-once). All commands of the web demo: [webapp/README.md](webapp/README.md).
+
+## Folders
+
+| Folder | What is in it |
+|---|---|
+| [`code/`](code) | The AI: one file for each step, and all scripts of the study |
+| [`webapp/`](webapp) | The web demo: website (Node.js), search and database (Python) |
+| [`data/`](data) | Photos of car parts, and lists of parts, names and searches |
+| [`tests/`](tests) | Automatic tests |
+| [`docs/`](docs) | All documents of the project |
+| [`report/`](report), [`slides/`](slides) | Final report and presentation |
+| [`demo/`](demo) | How to show the demo |
+| [`outputs/`](outputs) | Results of each step (the trained models are too big for GitHub) |
 
 ## Documents
 
-| For | Document |
+| Topic | Document |
 |---|---|
-| Customers and staff | [USER_GUIDE](docs/USER_GUIDE.md) |
-| The person who runs the system | [OPERATIONS](docs/OPERATIONS.md) |
-| What it must do, and how well | [REQUIREMENTS](docs/REQUIREMENTS.md), [NONFUNCTIONAL_REQUIREMENTS](docs/NONFUNCTIONAL_REQUIREMENTS.md) |
-| Which test checks which requirement | [TRACEABILITY](docs/TRACEABILITY.md) |
-| How it is built | [ARCHITECTURE](docs/ARCHITECTURE.md), [DATABASE](docs/DATABASE.md) |
-| Final report and presentation | [report/](report/), [slides/](slides/) |
-| Data and results | [REAL_DATA](docs/REAL_DATA.md), [SHOP_CATALOGUE](docs/SHOP_CATALOGUE.md), [RESULTS](docs/RESULTS.md) |
-| Test with users | [USABILITY_TEST](docs/USABILITY_TEST.md) |
-| Team and changes | [TEAM](docs/TEAM.md), [CHANGELOG](docs/CHANGELOG.md) |
+| Report and presentation | [Final report (PDF)](report/Final_Report_Car_Part_Retrieval.pdf) · [Slides (PDF)](slides/Final_Presentation.pdf) |
+| What the system must do | [Requirements](docs/REQUIREMENTS.md) · [Quality requirements](docs/NONFUNCTIONAL_REQUIREMENTS.md) · [Which test checks what](docs/TRACEABILITY.md) |
+| How it is built | [Architecture](docs/ARCHITECTURE.md) · [Database](docs/DATABASE.md) · [The study, step by step](docs/STUDY.md) |
+| Data and results | [Data](docs/REAL_DATA.md) · [Shop catalogue](docs/SHOP_CATALOGUE.md) · [Results](docs/RESULTS.md) |
+| How to use it | [User guide](docs/USER_GUIDE.md) · [Install and run](docs/OPERATIONS.md) · [Test with users](docs/USABILITY_TEST.md) |
+| The project | [Team](docs/TEAM.md) · [Changes](docs/CHANGELOG.md) |
 
-## Tests
+## Quality
+
+**343 automatic tests** pass. They cover 95% of the backend and of the rules for “No match”. GitHub runs the checks again after every push.
 
 ```bash
-python -m pytest -n 3 -m "not browser and not models"   # logic, pages, database, security: about 1 minute
-python -m pytest -n 2 -m browser                        # real Chrome: phone sizes, keyboard, accessibility
-python -m pytest -m models                              # the real AI models, without internet
-cd webapp && npm test                                   # the website, 1 second
-cd webapp && python pipeline.py                         # all checks and a build
+python -m pytest -n 3 -m "not browser and not models"   # the main tests, about 1 minute
+cd webapp && npm test                                   # the website, some seconds
 ```
 
-## The study, step by step
+## Team
 
-Every number in the results comes from one of these scripts in `code/scripts/`. The order of this table works.
-Put the Kaggle set [“50 types of car parts”](https://www.kaggle.com/datasets/gpiosenka/car-parts-40-classes) into
-`data/raw/kaggle_50_car_parts/` first (folders `train`, `valid`, `test`).
+| Member | Main part |
+|---|---|
+| **Tith Annchhengly** | Data: count and check the photos, copies, catalogue |
+| **Ty Kimhong** | Photo search, web demo, releases |
+| **Thypheap Sachakponleupragna** | Typed search: numbers, names, meaning |
+| **Leang Serminh** | Finding the part (YOLOv8) and reading the label |
 
-| Steps | What they do | Main result |
-|---|---|---|
-| 00, `count_photos.py`, 06, 07 | Get the photos, count them, find broken photos, copies and near-copies | `outputs/photo_check/`, `outputs/photo_overview/` |
-| 01, 18 | YOLOv8 on photos of whole cars: train, whole photo against crop | `outputs/part_crop/` |
-| 03, 09, 10 | CLIP vectors, list of clean test photos | `data/clean_test_ids.csv` |
-| 08, 11, 12 | “No match” test, train the adapter, compare all versions | `outputs/senior_vs_ours/summary.csv` |
-| 13, 14 | Bad photos, street photos | `outputs/bad_photos/`, `outputs/real_photos/` |
-| 15, 21 | Read labels: simulated labels, 1,892 catalogue photos | `outputs/photo_label/`, `outputs/real_label/` |
-| 16, 17 | Typed search with a made-up catalogue | `outputs/typed_search/` |
-| 19, 20 | Real catalogue and real searches (Amazon.com), typed search on them | `outputs/real_typed_search/` |
-| 23, 24 | Photos that real customers took of labels: get them, test them | `outputs/label_photos/` |
-| 29 | **The complete photo workflow**: YOLOv8 crop, both branches, order of the parts | `outputs/photo_workflow/` |
-| 30 | How sure are the numbers: ranges, tests of the differences, the most common mistakes | `outputs/statistics/` |
-| 31 | Is CLIP a good choice: five image models on our photos | `outputs/model_check/` |
-| 25 | Speed with the real models and with 100,000 parts | `outputs/speed/` |
-| 26, 27, 28 | Result of the user test, table of requirements and tests, numbers for the charts of the web app | `docs/`, `webapp/frontend/` |
-
-For the best model add `--tag vitl14` (steps 10 to 14), as written at the top of each script. Step 01 needs a graphics
-card (about 25 minutes); everything else runs on a normal processor. Steps 19 and 23 download several GB once, step 31 downloads 0.8 GB.
-
-Good to know:
-- **Four limits, never mix them.** `code/config.yaml` holds one limit for each kind of score: plain CLIP, CLIP with adapter,
-  words on the made-up catalogue, words on the real catalogue. The ones for the big CLIP model are in
-  `outputs/senior_vs_ours/thresholds.json`. Measure them again after a change of model or gallery.
-- **The YOLO weights** are looked for in `outputs/part_detector/carparts_seg_50ep/`, then in `carparts_seg_50ep_rerun/`.
-- **PaddleOCR**: the app runs its newest label models (PP-OCRv6) with ONNX Runtime, because that is 20 times faster on a
-  normal processor. The `paddleocr` package itself is only needed for steps 15 and 21.
-- Steps 02, 04, 05 and 22 were first tries. Steps 18, 20, 21, 24 and 29 replaced them, so they were removed.
-- **Photos and listings from Amazon** are used for tests only and are not shared ([docs/REAL_DATA.md](docs/REAL_DATA.md)).
+<p align="center"><b>“No match” is better than the wrong part.</b></p>

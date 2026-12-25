@@ -1,4 +1,4 @@
-# Datasets and generated files: re-create them with the scripts (see README run order)
+# Datasets and generated files: re-create them with the scripts (see docs/STUDY.md)
 data/raw/*
 data/processed/*
 outputs/*
@@ -13,9 +13,12 @@ datasets/
 demo/*
 !demo/README.md
 
-# Report and slides are shared by Drive, not on GitHub
-report/
-slides/
+# Report and slides: only the final report and the final slides are on GitHub, the rest is shared by Drive
+report/*
+!report/Final_Report_Car_Part_Retrieval.pdf
+slides/*
+!slides/Final_Presentation.pdf
+!slides/Final_Presentation.pptx
 
 # Python and editor files
 __pycache__/

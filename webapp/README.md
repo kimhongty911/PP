@@ -1,6 +1,6 @@
-# The web app: Car Part Finder
+# The web demo: Car Part Finder
 
-For tests and demos of the project **Data Analysis and Machine Learning for Car Part Retrieval**.
+A simple website to show and test the system of the project **Data Analysis and Machine Learning for Car Part Retrieval**.
 
 ## Start
 
@@ -16,7 +16,7 @@ To stop: press Ctrl+C in the terminal. If Windows asks “Terminate batch job (Y
 
 | Command | What it does |
 |---|---|
-| `npm start` | Starts the web app and opens the browser |
+| `npm start` | Starts the web demo and opens the browser |
 | `npm run check` | Asks the real AI the eight demos and 10 test photos, and says “READY” or “NOT READY”. Use it before a presentation |
 | `npm run check -- 185` | The same with all 185 test photos (about 3 minutes) |
 | `npm test` | Tests the code of the website, about 1 second, without the AI |
@@ -53,7 +53,7 @@ Browser  ->  frontend: Node.js + Express (port 3000)  ->  backend: Python + Fast
 | `frontend/test/` | Tests of the website with a stand-in for the AI |
 | `backend/` | AI search, database, staff pages, API ([docs/ARCHITECTURE.md](../docs/ARCHITECTURE.md)) |
 | `pipeline.py` | Tests, build and release of the backend |
-| `var/` | Databases, logs and builds. The app makes this folder by itself |
+| `var/` | Databases, logs and builds. The system makes this folder by itself |
 
 The numbers of the charts are in `frontend/public/data/results.json`. `python scripts/28_webapp_charts.py` (in `code/`) makes
 this file from the result files of the study.
@@ -62,11 +62,11 @@ this file from the result files of the study.
 
 | You see | Do this |
 |---|---|
-| “Port 3000 is already in use” | The web app is open already: go to http://localhost:3000 |
+| “Port 3000 is already in use” | The web demo is open already: go to http://localhost:3000 |
 | “The AI could not start” | Read the last lines of `var/website/engine.log` |
 | “This photo is not on this computer” | The photos are not in git. Copy the folder `demo` from the laptop of a team member |
-| The page “Test” has no test photos | The dataset is not in git. Put it into `data/raw/kaggle_50_car_parts` |
+| The page “Test” has no test photos | Put the photos from Kaggle into `data/raw/kaggle_50_car_parts` |
 | It is slow, or the computer hangs | Close other big programs. The AI needs about 4 GB of memory |
 
-Only this computer can open the web app. For phones on the same Wi-Fi, in PowerShell: `$env:HOST="0.0.0.0"; npm start`, then
+Only this computer can open the web demo. For phones on the same Wi-Fi, in PowerShell: `$env:HOST="0.0.0.0"; npm start`, then
 open `http://<address of the laptop>:3000` on the phone. Do this only in a network that you trust.
