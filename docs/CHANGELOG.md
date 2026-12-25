@@ -26,6 +26,11 @@ What changed against the plan or the last version, why, and what it touches. “
 - [RESULTS.md](RESULTS.md) says “baseline” everywhere for the pipeline that we compare with.
 - Final report: format of the template, more literature, methods and statistics. New: slides for the final presentation ([slides/](../slides/)).
 
+## Documents (25.12.2026, no change of the system)
+
+- New [README](../README.md) with pictures. The steps of the study moved to [STUDY.md](STUDY.md).
+- The final report and the final slides are now on GitHub, in [report/](../report/) and [slides/](../slides/).
+
 ## Version 1.2.0 (23.12.2026)
 
 - **One web app, one command**: `npm start` in the folder `webapp/`. The website (`webapp/frontend/`, Node.js) and the AI
