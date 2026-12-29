@@ -13,12 +13,15 @@ datasets/
 demo/*
 !demo/README.md
 
-# Report and slides: only the final report and the final slides are on GitHub, the rest is shared by Drive
+# Report and slides: only the final report and the newest slides are on GitHub, the rest is shared by Drive
 report/*
 !report/Final_Report_Car_Part_Retrieval.pdf
 slides/*
-!slides/Final_Presentation.pdf
-!slides/Final_Presentation.pptx
+!slides/Mid-Term PP.pdf
+!slides/Mid-Term PP.pptx
+
+# Files for the upload in Teams: copies of the report and the slides
+Submit/
 
 # Python and editor files
 __pycache__/

@@ -20,7 +20,6 @@ MIN_DIMENSION = 320
 NO_MATCH_THRESHOLD = 0.35
 LOW_CONFIDENCE = 0.6
 ALPHA_NO_TEXT = 0.75
-ALPHA_WITH_TEXT = 0.4
 
 
 def rejected_by_validator(img):

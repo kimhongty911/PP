@@ -132,7 +132,7 @@ are known.
   into a tuning half (998) and a test half (994).
 - **What they show.** We looked at all 1,051 photos on which the reader found text, and at 96 others: 235 show a label, a
   box or a number, and 96 show the own part number so that a person can read it. In a random sample of 240 test photos,
-  the part itself was clearly visible on 102 (42%). The others show a whole car, an engine, a box or a detail.
+  the part itself was clearly visible on 102 (42.5%). The others show a whole car, an engine, a box or a detail.
 - **Marks.** `data/catalogue/label_photo_marks.csv` and `part_photo_marks.csv` hold the marks. They were made by the AI
   assistant of this project, by eye and without the answers of the system. A team member should check a sample.
 
