@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="report/Final_Report_Car_Part_Retrieval.pdf"><b>Final report</b></a> ·
-  <a href="slides/Final_Presentation.pdf"><b>Slides</b></a> ·
+  <a href="slides/Mid-Term%20PP.pdf"><b>Slides</b></a> ·
   <a href="#results"><b>Results</b></a> ·
   <a href="#start-the-web-demo"><b>Web demo</b></a> ·
   <a href="#documents"><b>Documents</b></a>
@@ -27,8 +27,8 @@
 ## The problem
 
 A customer has an old car part in the hand, but does not know its name or its number. Many parts look the same, and the wrong
-one does not fit the car. In the USA, about **1 in 5** car parts bought online is sent back
-(National Retail Federation, in MOTOR magazine, 2023).
+one does not fit the car. About **1 in 5** car parts bought in the USA is sent back
+([National Retail Federation](https://nrf.com/media-center/press-releases/428-billion-merchandise-returned-2020), 2020: 19.4%).
 
 **Car Part Finder** is our system for this problem. It looks at a photo of the part, reads its label, and searches a shop list
 of 1,892 parts. When it is not sure, it says so.
@@ -38,7 +38,7 @@ of 1,892 parts. When it is not sure, it says so.
 | | Goal | Result | Reached? |
 |:-:|---|---|:-:|
 | **1** | Find the part from a **photo** | Right part type: 98% of clean photos, 50% of customer photos | **Yes** |
-| **2** | Say **“No match”** when not sure | Wrong answers on customer photos: from 50% down to 7% | **Mostly** |
+| **2** | Say **“No match”** when not sure | Wrong answers on customer photos: from 60.8% (old system) down to 7.4% | **Mostly** |
 | **3** | Read the **number** on the label | 73% of the readable numbers found, no wrong number | **Yes** |
 
 ## What the customer sees
@@ -85,7 +85,7 @@ More pictures and all error cases: [Architecture](docs/ARCHITECTURE.md).
 ## Results
 
 <p align="center">
-  <img src="docs/images/results.png" width="100%" alt="Goal 1: right answers go from 92 to 98 percent on 185 clean photos and from 37 to 50 percent on 994 customer photos. Goal 2: wrong answers go from 50 to 7 percent. Goal 3: 73 percent of the readable numbers are found, none wrong, and 99.6 percent of the typed numbers find the exact part.">
+  <img src="docs/images/results.png" width="100%" alt="Goal 1: right answers go from 92 to 98 percent on 185 clean photos and from 37 to 50 percent on 994 customer photos. Goal 2: wrong answers on the customer photos go from 60.8 percent with the old system to 7.4 percent with ours. Goal 3: 73 percent of the readable numbers are found, none wrong, and 99.6 percent of the typed numbers find the exact part.">
 </p>
 
 A *right* answer means: the right part type comes first.
@@ -94,7 +94,7 @@ A *right* answer means: the right part type comes first.
 
 | Today | Next step |
 |---|---|
-| The shop does not have the part: 15% false answers (goal: 12%) | Train with more customer photos |
+| The shop does not have the part: 15% false answers (goal: 12%) | Train with customer photos |
 | Only our team has tested the system | Test it with 5 to 8 other people |
 | We have no partner shop yet | Try it in a shop in Phnom Penh |
 
@@ -138,7 +138,7 @@ answer is checked in front of you.
 
 | Topic | Document |
 |---|---|
-| Report and presentation | [Final report (PDF)](report/Final_Report_Car_Part_Retrieval.pdf) · [Slides (PDF)](slides/Final_Presentation.pdf) |
+| Report and presentation | [Final report (PDF)](report/Final_Report_Car_Part_Retrieval.pdf) · [Slides (PDF)](slides/Mid-Term%20PP.pdf) |
 | What the system must do | [Requirements](docs/REQUIREMENTS.md) · [Quality requirements](docs/NONFUNCTIONAL_REQUIREMENTS.md) · [Which test checks what](docs/TRACEABILITY.md) |
 | How it is built | [Architecture](docs/ARCHITECTURE.md) · [Database](docs/DATABASE.md) · [The study, step by step](docs/STUDY.md) |
 | Data and results | [Data](docs/REAL_DATA.md) · [Shop catalogue](docs/SHOP_CATALOGUE.md) · [Results](docs/RESULTS.md) |

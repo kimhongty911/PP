@@ -7,7 +7,7 @@ checks (`@pytest.mark.req("FR-01")`). The program stops with an error when a req
 “Automatic tests” counts single checks: one test that runs with five different inputs counts as five.
 
 <!-- table:start -->
-Last test run: 23.12.2026. **33 of 33 requirements are built, and all their automatic tests pass.**
+Last test run: 29.12.2026. **33 of 33 requirements are built, and all their automatic tests pass.**
 Two goals need more than automatic tests: NFR-02 is measured with photos (partly met) and NFR-04 with people (not done yet).
 See the measured results in [NONFUNCTIONAL_REQUIREMENTS.md](NONFUNCTIONAL_REQUIREMENTS.md).
 

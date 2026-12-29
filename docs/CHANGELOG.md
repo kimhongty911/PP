@@ -26,6 +26,13 @@ What changed against the plan or the last version, why, and what it touches. “
 - [RESULTS.md](RESULTS.md) says “baseline” everywhere for the pipeline that we compare with.
 - Final report: format of the template, more literature, methods and statistics. New: slides for the final presentation ([slides/](../slides/)).
 
+## Documents (29.12.2026, no change of the system)
+
+- New slides for the mid-term presentation: [Mid-Term PP](<../slides/Mid-Term PP.pdf>), 19 slides. They replace the slides of 25.12.2026.
+- Report, slides and README now use the same numbers and words. Example: wrong answers on customer photos go from 60.8% (baseline, the
+  “old system” of the slides) to 7.4%.
+- Report: the number of returned car parts (19.4%) now comes from the National Retail Federation itself, not from a magazine.
+
 ## Documents (25.12.2026, no change of the system)
 
 - New [README](../README.md) with pictures. The steps of the study moved to [STUDY.md](STUDY.md).
